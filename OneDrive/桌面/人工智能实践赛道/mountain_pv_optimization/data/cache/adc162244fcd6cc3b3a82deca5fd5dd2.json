@@ -1,0 +1,1759 @@
+{
+  "instance_id": "r11",
+  "cut_result": [
+    {
+      "material_id": "mat_0",
+      "is_used": true,
+      "cuts": [
+        {
+          "spec_l": 2.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "material_id": "mat_1",
+      "is_used": true,
+      "cuts": [
+        {
+          "spec_l": 2.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "material_id": "mat_2",
+      "is_used": true,
+      "cuts": [
+        {
+          "spec_l": 2.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "material_id": "mat_3",
+      "is_used": true,
+      "cuts": [
+        {
+          "spec_l": 2.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "material_id": "mat_4",
+      "is_used": true,
+      "cuts": [
+        {
+          "spec_l": 2.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "material_id": "mat_5",
+      "is_used": true,
+      "cuts": [
+        {
+          "spec_l": 2.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "material_id": "mat_6",
+      "is_used": true,
+      "cuts": [
+        {
+          "spec_l": 2.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "material_id": "mat_7",
+      "is_used": true,
+      "cuts": [
+        {
+          "spec_l": 2.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "material_id": "mat_8",
+      "is_used": true,
+      "cuts": [
+        {
+          "spec_l": 2.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "material_id": "mat_9",
+      "is_used": true,
+      "cuts": [
+        {
+          "spec_l": 2.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "material_id": "mat_10",
+      "is_used": true,
+      "cuts": [
+        {
+          "spec_l": 2.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "material_id": "mat_11",
+      "is_used": true,
+      "cuts": [
+        {
+          "spec_l": 2.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "material_id": "mat_12",
+      "is_used": true,
+      "cuts": [
+        {
+          "spec_l": 2.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "material_id": "mat_13",
+      "is_used": true,
+      "cuts": [
+        {
+          "spec_l": 2.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "material_id": "mat_14",
+      "is_used": true,
+      "cuts": [
+        {
+          "spec_l": 2.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "material_id": "mat_15",
+      "is_used": true,
+      "cuts": [
+        {
+          "spec_l": 2.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "material_id": "mat_16",
+      "is_used": true,
+      "cuts": [
+        {
+          "spec_l": 2.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "material_id": "mat_17",
+      "is_used": true,
+      "cuts": [
+        {
+          "spec_l": 2.0,
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "material_id": "mat_18",
+      "is_used": false,
+      "cuts": []
+    },
+    {
+      "material_id": "mat_19",
+      "is_used": false,
+      "cuts": []
+    },
+    {
+      "material_id": "mat_20",
+      "is_used": false,
+      "cuts": []
+    },
+    {
+      "material_id": "mat_21",
+      "is_used": false,
+      "cuts": []
+    },
+    {
+      "material_id": "mat_22",
+      "is_used": false,
+      "cuts": []
+    }
+  ],
+  "partition_result": [
+    {
+      "panel_id": "pva_67",
+      "grid_coord": [
+        53,
+        6
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 1,
+      "inverter_id": 1
+    },
+    {
+      "panel_id": "pva_68",
+      "grid_coord": [
+        53,
+        8
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 1,
+      "inverter_id": 1
+    },
+    {
+      "panel_id": "pva_55",
+      "grid_coord": [
+        52,
+        6
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 1,
+      "inverter_id": 1
+    },
+    {
+      "panel_id": "pva_52",
+      "grid_coord": [
+        51,
+        13
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 1,
+      "inverter_id": 1
+    },
+    {
+      "panel_id": "pva_48",
+      "grid_coord": [
+        50,
+        15
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 1,
+      "inverter_id": 1
+    },
+    {
+      "panel_id": "pva_46",
+      "grid_coord": [
+        50,
+        10
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 1,
+      "inverter_id": 1
+    },
+    {
+      "panel_id": "pva_53",
+      "grid_coord": [
+        51,
+        15
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 1,
+      "inverter_id": 1
+    },
+    {
+      "panel_id": "pva_58",
+      "grid_coord": [
+        52,
+        13
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 1,
+      "inverter_id": 1
+    },
+    {
+      "panel_id": "pva_63",
+      "grid_coord": [
+        52,
+        10
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 1,
+      "inverter_id": 1
+    },
+    {
+      "panel_id": "pva_49",
+      "grid_coord": [
+        51,
+        6
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 1,
+      "inverter_id": 1
+    },
+    {
+      "panel_id": "pva_47",
+      "grid_coord": [
+        50,
+        13
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 1,
+      "inverter_id": 1
+    },
+    {
+      "panel_id": "pva_56",
+      "grid_coord": [
+        52,
+        8
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 1,
+      "inverter_id": 1
+    },
+    {
+      "panel_id": "pva_45",
+      "grid_coord": [
+        50,
+        8
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 1,
+      "inverter_id": 1
+    },
+    {
+      "panel_id": "pva_50",
+      "grid_coord": [
+        51,
+        8
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 1,
+      "inverter_id": 1
+    },
+    {
+      "panel_id": "pva_64",
+      "grid_coord": [
+        52,
+        13
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 1,
+      "inverter_id": 1
+    },
+    {
+      "panel_id": "pva_51",
+      "grid_coord": [
+        51,
+        10
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 1,
+      "inverter_id": 1
+    },
+    {
+      "panel_id": "pva_57",
+      "grid_coord": [
+        52,
+        10
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 1,
+      "inverter_id": 1
+    },
+    {
+      "panel_id": "pva_44",
+      "grid_coord": [
+        50,
+        6
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 1,
+      "inverter_id": 1
+    },
+    {
+      "panel_id": "pva_69",
+      "grid_coord": [
+        53,
+        10
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 1,
+      "inverter_id": 1
+    },
+    {
+      "panel_id": "pva_61",
+      "grid_coord": [
+        52,
+        6
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 1,
+      "inverter_id": 1
+    },
+    {
+      "panel_id": "pva_73",
+      "grid_coord": [
+        54,
+        10
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 1,
+      "inverter_id": 1
+    },
+    {
+      "panel_id": "pva_62",
+      "grid_coord": [
+        52,
+        8
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 1,
+      "inverter_id": 1
+    },
+    {
+      "panel_id": "pva_16",
+      "grid_coord": [
+        44,
+        6
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 2,
+      "inverter_id": 2
+    },
+    {
+      "panel_id": "pva_13",
+      "grid_coord": [
+        43,
+        6
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 2,
+      "inverter_id": 2
+    },
+    {
+      "panel_id": "pva_19",
+      "grid_coord": [
+        45,
+        6
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 2,
+      "inverter_id": 2
+    },
+    {
+      "panel_id": "pva_2",
+      "grid_coord": [
+        40,
+        6
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 2,
+      "inverter_id": 2
+    },
+    {
+      "panel_id": "pva_18",
+      "grid_coord": [
+        44,
+        10
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 2,
+      "inverter_id": 2
+    },
+    {
+      "panel_id": "pva_6",
+      "grid_coord": [
+        41,
+        8
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 2,
+      "inverter_id": 2
+    },
+    {
+      "panel_id": "pva_17",
+      "grid_coord": [
+        44,
+        8
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 2,
+      "inverter_id": 2
+    },
+    {
+      "panel_id": "pva_3",
+      "grid_coord": [
+        40,
+        8
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 2,
+      "inverter_id": 2
+    },
+    {
+      "panel_id": "pva_9",
+      "grid_coord": [
+        42,
+        8
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 2,
+      "inverter_id": 2
+    },
+    {
+      "panel_id": "pva_20",
+      "grid_coord": [
+        45,
+        8
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 2,
+      "inverter_id": 2
+    },
+    {
+      "panel_id": "pva_8",
+      "grid_coord": [
+        42,
+        6
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 2,
+      "inverter_id": 2
+    },
+    {
+      "panel_id": "pva_5",
+      "grid_coord": [
+        41,
+        6
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 2,
+      "inverter_id": 2
+    },
+    {
+      "panel_id": "pva_15",
+      "grid_coord": [
+        43,
+        10
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 2,
+      "inverter_id": 2
+    },
+    {
+      "panel_id": "pva_1",
+      "grid_coord": [
+        40,
+        8
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 2,
+      "inverter_id": 2
+    },
+    {
+      "panel_id": "pva_4",
+      "grid_coord": [
+        41,
+        4
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 2,
+      "inverter_id": 2
+    },
+    {
+      "panel_id": "pva_11",
+      "grid_coord": [
+        43,
+        2
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 2,
+      "inverter_id": 2
+    },
+    {
+      "panel_id": "pva_14",
+      "grid_coord": [
+        43,
+        8
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 2,
+      "inverter_id": 2
+    },
+    {
+      "panel_id": "pva_12",
+      "grid_coord": [
+        43,
+        4
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 2,
+      "inverter_id": 2
+    },
+    {
+      "panel_id": "pva_7",
+      "grid_coord": [
+        42,
+        4
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 2,
+      "inverter_id": 2
+    },
+    {
+      "panel_id": "pva_21",
+      "grid_coord": [
+        45,
+        10
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 2,
+      "inverter_id": 2
+    },
+    {
+      "panel_id": "pva_10",
+      "grid_coord": [
+        42,
+        10
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 2,
+      "inverter_id": 2
+    },
+    {
+      "panel_id": "pva_0",
+      "grid_coord": [
+        40,
+        6
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 2,
+      "inverter_id": 2
+    },
+    {
+      "panel_id": "pva_104",
+      "grid_coord": [
+        59,
+        15
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 3,
+      "inverter_id": 3
+    },
+    {
+      "panel_id": "pva_99",
+      "grid_coord": [
+        58,
+        13
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 3,
+      "inverter_id": 3
+    },
+    {
+      "panel_id": "pva_102",
+      "grid_coord": [
+        58,
+        19
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 3,
+      "inverter_id": 3
+    },
+    {
+      "panel_id": "pva_89",
+      "grid_coord": [
+        57,
+        15
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 3,
+      "inverter_id": 3
+    },
+    {
+      "panel_id": "pva_105",
+      "grid_coord": [
+        59,
+        17
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 3,
+      "inverter_id": 3
+    },
+    {
+      "panel_id": "pva_80",
+      "grid_coord": [
+        55,
+        17
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 3,
+      "inverter_id": 3
+    },
+    {
+      "panel_id": "pva_107",
+      "grid_coord": [
+        59,
+        21
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 3,
+      "inverter_id": 3
+    },
+    {
+      "panel_id": "pva_96",
+      "grid_coord": [
+        57,
+        19
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 3,
+      "inverter_id": 3
+    },
+    {
+      "panel_id": "pva_100",
+      "grid_coord": [
+        58,
+        15
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 3,
+      "inverter_id": 3
+    },
+    {
+      "panel_id": "pva_95",
+      "grid_coord": [
+        57,
+        17
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 3,
+      "inverter_id": 3
+    },
+    {
+      "panel_id": "pva_94",
+      "grid_coord": [
+        57,
+        15
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 3,
+      "inverter_id": 3
+    },
+    {
+      "panel_id": "pva_90",
+      "grid_coord": [
+        57,
+        17
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 3,
+      "inverter_id": 3
+    },
+    {
+      "panel_id": "pva_97",
+      "grid_coord": [
+        57,
+        21
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 3,
+      "inverter_id": 3
+    },
+    {
+      "panel_id": "pva_91",
+      "grid_coord": [
+        57,
+        19
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 3,
+      "inverter_id": 3
+    },
+    {
+      "panel_id": "pva_85",
+      "grid_coord": [
+        56,
+        17
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 3,
+      "inverter_id": 3
+    },
+    {
+      "panel_id": "pva_88",
+      "grid_coord": [
+        57,
+        13
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 3,
+      "inverter_id": 3
+    },
+    {
+      "panel_id": "pva_98",
+      "grid_coord": [
+        58,
+        10
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 3,
+      "inverter_id": 3
+    },
+    {
+      "panel_id": "pva_86",
+      "grid_coord": [
+        56,
+        19
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 3,
+      "inverter_id": 3
+    },
+    {
+      "panel_id": "pva_103",
+      "grid_coord": [
+        58,
+        21
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 3,
+      "inverter_id": 3
+    },
+    {
+      "panel_id": "pva_81",
+      "grid_coord": [
+        55,
+        19
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 3,
+      "inverter_id": 3
+    },
+    {
+      "panel_id": "pva_101",
+      "grid_coord": [
+        58,
+        17
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 3,
+      "inverter_id": 3
+    },
+    {
+      "panel_id": "pva_106",
+      "grid_coord": [
+        59,
+        19
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 3,
+      "inverter_id": 3
+    },
+    {
+      "panel_id": "pva_93",
+      "grid_coord": [
+        57,
+        13
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 3,
+      "inverter_id": 3
+    },
+    {
+      "panel_id": "pva_29",
+      "grid_coord": [
+        46,
+        13
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 4,
+      "inverter_id": 4
+    },
+    {
+      "panel_id": "pva_37",
+      "grid_coord": [
+        48,
+        13
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 4,
+      "inverter_id": 4
+    },
+    {
+      "panel_id": "pva_39",
+      "grid_coord": [
+        49,
+        6
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 4,
+      "inverter_id": 4
+    },
+    {
+      "panel_id": "pva_32",
+      "grid_coord": [
+        47,
+        10
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 4,
+      "inverter_id": 4
+    },
+    {
+      "panel_id": "pva_40",
+      "grid_coord": [
+        49,
+        8
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 4,
+      "inverter_id": 4
+    },
+    {
+      "panel_id": "pva_42",
+      "grid_coord": [
+        49,
+        13
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 4,
+      "inverter_id": 4
+    },
+    {
+      "panel_id": "pva_27",
+      "grid_coord": [
+        46,
+        8
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 4,
+      "inverter_id": 4
+    },
+    {
+      "panel_id": "pva_26",
+      "grid_coord": [
+        46,
+        6
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 4,
+      "inverter_id": 4
+    },
+    {
+      "panel_id": "pva_22",
+      "grid_coord": [
+        46,
+        6
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 4,
+      "inverter_id": 4
+    },
+    {
+      "panel_id": "pva_34",
+      "grid_coord": [
+        48,
+        6
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 4,
+      "inverter_id": 4
+    },
+    {
+      "panel_id": "pva_30",
+      "grid_coord": [
+        47,
+        6
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 4,
+      "inverter_id": 4
+    },
+    {
+      "panel_id": "pva_43",
+      "grid_coord": [
+        49,
+        15
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 4,
+      "inverter_id": 4
+    },
+    {
+      "panel_id": "pva_23",
+      "grid_coord": [
+        46,
+        8
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 4,
+      "inverter_id": 4
+    },
+    {
+      "panel_id": "pva_36",
+      "grid_coord": [
+        48,
+        10
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 4,
+      "inverter_id": 4
+    },
+    {
+      "panel_id": "pva_38",
+      "grid_coord": [
+        48,
+        15
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 4,
+      "inverter_id": 4
+    },
+    {
+      "panel_id": "pva_33",
+      "grid_coord": [
+        47,
+        13
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 4,
+      "inverter_id": 4
+    },
+    {
+      "panel_id": "pva_31",
+      "grid_coord": [
+        47,
+        8
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 4,
+      "inverter_id": 4
+    },
+    {
+      "panel_id": "pva_41",
+      "grid_coord": [
+        49,
+        10
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 4,
+      "inverter_id": 4
+    },
+    {
+      "panel_id": "pva_24",
+      "grid_coord": [
+        46,
+        10
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 4,
+      "inverter_id": 4
+    },
+    {
+      "panel_id": "pva_25",
+      "grid_coord": [
+        46,
+        13
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 4,
+      "inverter_id": 4
+    },
+    {
+      "panel_id": "pva_28",
+      "grid_coord": [
+        46,
+        10
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 4,
+      "inverter_id": 4
+    },
+    {
+      "panel_id": "pva_35",
+      "grid_coord": [
+        48,
+        8
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 4,
+      "inverter_id": 4
+    },
+    {
+      "panel_id": "pva_92",
+      "grid_coord": [
+        57,
+        10
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 5,
+      "inverter_id": 5
+    },
+    {
+      "panel_id": "pva_72",
+      "grid_coord": [
+        53,
+        17
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 5,
+      "inverter_id": 5
+    },
+    {
+      "panel_id": "pva_66",
+      "grid_coord": [
+        52,
+        17
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 5,
+      "inverter_id": 5
+    },
+    {
+      "panel_id": "pva_82",
+      "grid_coord": [
+        56,
+        10
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 5,
+      "inverter_id": 5
+    },
+    {
+      "panel_id": "pva_83",
+      "grid_coord": [
+        56,
+        13
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 5,
+      "inverter_id": 5
+    },
+    {
+      "panel_id": "pva_71",
+      "grid_coord": [
+        53,
+        15
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 5,
+      "inverter_id": 5
+    },
+    {
+      "panel_id": "pva_70",
+      "grid_coord": [
+        53,
+        13
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 5,
+      "inverter_id": 5
+    },
+    {
+      "panel_id": "pva_77",
+      "grid_coord": [
+        55,
+        10
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 5,
+      "inverter_id": 5
+    },
+    {
+      "panel_id": "pva_79",
+      "grid_coord": [
+        55,
+        15
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 5,
+      "inverter_id": 5
+    },
+    {
+      "panel_id": "pva_65",
+      "grid_coord": [
+        52,
+        15
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 5,
+      "inverter_id": 5
+    },
+    {
+      "panel_id": "pva_60",
+      "grid_coord": [
+        52,
+        17
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 5,
+      "inverter_id": 5
+    },
+    {
+      "panel_id": "pva_75",
+      "grid_coord": [
+        54,
+        15
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 5,
+      "inverter_id": 5
+    },
+    {
+      "panel_id": "pva_76",
+      "grid_coord": [
+        54,
+        17
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 5,
+      "inverter_id": 5
+    },
+    {
+      "panel_id": "pva_78",
+      "grid_coord": [
+        55,
+        13
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 5,
+      "inverter_id": 5
+    },
+    {
+      "panel_id": "pva_59",
+      "grid_coord": [
+        52,
+        15
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 5,
+      "inverter_id": 5
+    },
+    {
+      "panel_id": "pva_84",
+      "grid_coord": [
+        56,
+        15
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 5,
+      "inverter_id": 5
+    },
+    {
+      "panel_id": "pva_54",
+      "grid_coord": [
+        51,
+        17
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 5,
+      "inverter_id": 5
+    },
+    {
+      "panel_id": "pva_74",
+      "grid_coord": [
+        54,
+        13
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 5,
+      "inverter_id": 5
+    },
+    {
+      "panel_id": "pva_87",
+      "grid_coord": [
+        57,
+        10
+      ],
+      "cut_spec": [
+        2.0,
+        3.0
+      ],
+      "zone_id": 5,
+      "inverter_id": 5
+    }
+  ],
+  "zone_summary": [
+    {
+      "zone_id": 1,
+      "inverter_id": 1,
+      "pva_count": 22,
+      "perimeter": 66.0,
+      "total_power": 6.6
+    },
+    {
+      "zone_id": 2,
+      "inverter_id": 2,
+      "pva_count": 22,
+      "perimeter": 64.0,
+      "total_power": 6.6
+    },
+    {
+      "zone_id": 3,
+      "inverter_id": 3,
+      "pva_count": 23,
+      "perimeter": 70.0,
+      "total_power": 6.8999999999999995
+    },
+    {
+      "zone_id": 4,
+      "inverter_id": 4,
+      "pva_count": 22,
+      "perimeter": 60.0,
+      "total_power": 6.6
+    },
+    {
+      "zone_id": 5,
+      "inverter_id": 5,
+      "pva_count": 19,
+      "perimeter": 70.0,
+      "total_power": 5.7
+    }
+  ],
+  "constraint_satisfaction": true,
+  "total_pva_count": 108,
+  "total_perimeter": 330.0,
+  "solver_method": "default",
+  "optimization_history": [
+    {
+      "iteration": 1,
+      "lb": 18.0,
+      "ub": 330.0,
+      "gap": 312.0,
+      "feasible": true,
+      "total_perimeter": 330.0,
+      "n_cuts": 1,
+      "time": 53.04553580284119
+    },
+    {
+      "iteration": 2,
+      "lb": 18.0,
+      "ub": 330.0,
+      "gap": 312.0,
+      "feasible": true,
+      "total_perimeter": 340.0,
+      "n_cuts": 2,
+      "time": 44.68898558616638
+    },
+    {
+      "iteration": 3,
+      "lb": 18.0,
+      "ub": 330.0,
+      "gap": 312.0,
+      "feasible": true,
+      "total_perimeter": 386.0,
+      "n_cuts": 3,
+      "time": 59.10680031776428
+    },
+    {
+      "iteration": 4,
+      "lb": 18.0,
+      "ub": 330.0,
+      "gap": 312.0,
+      "feasible": true,
+      "total_perimeter": 372.0,
+      "n_cuts": 5,
+      "time": 44.295326232910156
+    },
+    {
+      "iteration": 5,
+      "lb": 18.0,
+      "ub": 330.0,
+      "gap": 312.0,
+      "feasible": true,
+      "total_perimeter": 352.0,
+      "n_cuts": 7,
+      "time": 47.53618001937866
+    },
+    {
+      "iteration": 6,
+      "lb": 18.0,
+      "ub": 330.0,
+      "gap": 312.0,
+      "feasible": true,
+      "total_perimeter": 354.0,
+      "n_cuts": 9,
+      "time": 49.70216727256775
+    },
+    {
+      "iteration": 7,
+      "lb": 18.0,
+      "ub": 330.0,
+      "gap": 312.0,
+      "feasible": true,
+      "total_perimeter": 362.0,
+      "n_cuts": 11,
+      "time": 52.10353636741638
+    },
+    {
+      "iteration": 8,
+      "lb": 18.0,
+      "ub": 330.0,
+      "gap": 312.0,
+      "feasible": true,
+      "total_perimeter": 332.0,
+      "n_cuts": 13,
+      "time": 43.46802282333374
+    },
+    {
+      "iteration": 9,
+      "lb": 18.0,
+      "ub": 330.0,
+      "gap": 312.0,
+      "feasible": true,
+      "total_perimeter": 350.0,
+      "n_cuts": 15,
+      "time": 55.952946186065674
+    },
+    {
+      "iteration": 10,
+      "lb": 18.0,
+      "ub": 330.0,
+      "gap": 312.0,
+      "feasible": true,
+      "total_perimeter": 360.0,
+      "n_cuts": 17,
+      "time": 60.65407633781433
+    }
+  ]
+}

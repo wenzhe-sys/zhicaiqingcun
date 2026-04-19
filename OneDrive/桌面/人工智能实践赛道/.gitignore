@@ -1,0 +1,29 @@
+# Dependencies
+app/node_modules/
+server/venv/
+
+# Build
+app/dist/
+
+# Database & uploads
+server/data/db.sqlite3
+server/data/uploads/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.local

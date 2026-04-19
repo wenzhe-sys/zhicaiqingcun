@@ -1,0 +1,4285 @@
+{
+  "instance_id": "r54",
+  "module1_output": {
+    "instance_id": "r54",
+    "cut_result": [
+      {
+        "material_id": "mat_0",
+        "is_used": true,
+        "cuts": [
+          {
+            "spec_l": 2.0,
+            "quantity": 6
+          }
+        ]
+      },
+      {
+        "material_id": "mat_1",
+        "is_used": true,
+        "cuts": [
+          {
+            "spec_l": 2.0,
+            "quantity": 6
+          }
+        ]
+      },
+      {
+        "material_id": "mat_2",
+        "is_used": true,
+        "cuts": [
+          {
+            "spec_l": 2.0,
+            "quantity": 6
+          }
+        ]
+      },
+      {
+        "material_id": "mat_3",
+        "is_used": true,
+        "cuts": [
+          {
+            "spec_l": 2.0,
+            "quantity": 6
+          }
+        ]
+      },
+      {
+        "material_id": "mat_4",
+        "is_used": true,
+        "cuts": [
+          {
+            "spec_l": 2.0,
+            "quantity": 6
+          }
+        ]
+      },
+      {
+        "material_id": "mat_5",
+        "is_used": true,
+        "cuts": [
+          {
+            "spec_l": 2.0,
+            "quantity": 6
+          }
+        ]
+      },
+      {
+        "material_id": "mat_6",
+        "is_used": true,
+        "cuts": [
+          {
+            "spec_l": 2.0,
+            "quantity": 6
+          }
+        ]
+      },
+      {
+        "material_id": "mat_7",
+        "is_used": true,
+        "cuts": [
+          {
+            "spec_l": 2.0,
+            "quantity": 6
+          }
+        ]
+      },
+      {
+        "material_id": "mat_8",
+        "is_used": true,
+        "cuts": [
+          {
+            "spec_l": 2.0,
+            "quantity": 6
+          }
+        ]
+      },
+      {
+        "material_id": "mat_9",
+        "is_used": false,
+        "cuts": []
+      },
+      {
+        "material_id": "mat_10",
+        "is_used": false,
+        "cuts": []
+      },
+      {
+        "material_id": "mat_11",
+        "is_used": false,
+        "cuts": []
+      },
+      {
+        "material_id": "mat_12",
+        "is_used": false,
+        "cuts": []
+      },
+      {
+        "material_id": "mat_13",
+        "is_used": false,
+        "cuts": []
+      }
+    ],
+    "partition_result": [
+      {
+        "panel_id": "pva_0",
+        "grid_coord": [
+          47,
+          19
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 1,
+        "inverter_id": 1
+      },
+      {
+        "panel_id": "pva_1",
+        "grid_coord": [
+          47,
+          23
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 1,
+        "inverter_id": 1
+      },
+      {
+        "panel_id": "pva_2",
+        "grid_coord": [
+          54,
+          25
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 1,
+        "inverter_id": 1
+      },
+      {
+        "panel_id": "pva_3",
+        "grid_coord": [
+          54,
+          16
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 1,
+        "inverter_id": 1
+      },
+      {
+        "panel_id": "pva_4",
+        "grid_coord": [
+          46,
+          5
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 1,
+        "inverter_id": 1
+      },
+      {
+        "panel_id": "pva_5",
+        "grid_coord": [
+          53,
+          7
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 1,
+        "inverter_id": 1
+      },
+      {
+        "panel_id": "pva_6",
+        "grid_coord": [
+          49,
+          3
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 1,
+        "inverter_id": 1
+      },
+      {
+        "panel_id": "pva_7",
+        "grid_coord": [
+          48,
+          12
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 1,
+        "inverter_id": 1
+      },
+      {
+        "panel_id": "pva_8",
+        "grid_coord": [
+          57,
+          22
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 1,
+        "inverter_id": 1
+      },
+      {
+        "panel_id": "pva_9",
+        "grid_coord": [
+          56,
+          6
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 1,
+        "inverter_id": 1
+      },
+      {
+        "panel_id": "pva_10",
+        "grid_coord": [
+          58,
+          15
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 1,
+        "inverter_id": 1
+      },
+      {
+        "panel_id": "pva_11",
+        "grid_coord": [
+          54,
+          21
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 1,
+        "inverter_id": 1
+      },
+      {
+        "panel_id": "pva_12",
+        "grid_coord": [
+          53,
+          9
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 1,
+        "inverter_id": 1
+      },
+      {
+        "panel_id": "pva_13",
+        "grid_coord": [
+          49,
+          22
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 1,
+        "inverter_id": 1
+      },
+      {
+        "panel_id": "pva_14",
+        "grid_coord": [
+          45,
+          13
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 1,
+        "inverter_id": 1
+      },
+      {
+        "panel_id": "pva_15",
+        "grid_coord": [
+          58,
+          13
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 1,
+        "inverter_id": 1
+      },
+      {
+        "panel_id": "pva_16",
+        "grid_coord": [
+          51,
+          17
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 1,
+        "inverter_id": 1
+      },
+      {
+        "panel_id": "pva_17",
+        "grid_coord": [
+          45,
+          26
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 1,
+        "inverter_id": 1
+      },
+      {
+        "panel_id": "pva_18",
+        "grid_coord": [
+          57,
+          14
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 1,
+        "inverter_id": 1
+      },
+      {
+        "panel_id": "pva_19",
+        "grid_coord": [
+          52,
+          20
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 1,
+        "inverter_id": 1
+      },
+      {
+        "panel_id": "pva_20",
+        "grid_coord": [
+          58,
+          20
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 1,
+        "inverter_id": 1
+      },
+      {
+        "panel_id": "pva_21",
+        "grid_coord": [
+          49,
+          7
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 1,
+        "inverter_id": 1
+      },
+      {
+        "panel_id": "pva_22",
+        "grid_coord": [
+          49,
+          16
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 1,
+        "inverter_id": 1
+      },
+      {
+        "panel_id": "pva_23",
+        "grid_coord": [
+          48,
+          11
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 1,
+        "inverter_id": 1
+      },
+      {
+        "panel_id": "pva_24",
+        "grid_coord": [
+          51,
+          7
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 1,
+        "inverter_id": 1
+      },
+      {
+        "panel_id": "pva_25",
+        "grid_coord": [
+          45,
+          15
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 2,
+        "inverter_id": 2
+      },
+      {
+        "panel_id": "pva_26",
+        "grid_coord": [
+          47,
+          15
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 2,
+        "inverter_id": 2
+      },
+      {
+        "panel_id": "pva_27",
+        "grid_coord": [
+          56,
+          17
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 2,
+        "inverter_id": 2
+      },
+      {
+        "panel_id": "pva_28",
+        "grid_coord": [
+          49,
+          16
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 2,
+        "inverter_id": 2
+      },
+      {
+        "panel_id": "pva_29",
+        "grid_coord": [
+          58,
+          8
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 2,
+        "inverter_id": 2
+      },
+      {
+        "panel_id": "pva_30",
+        "grid_coord": [
+          50,
+          25
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 2,
+        "inverter_id": 2
+      },
+      {
+        "panel_id": "pva_31",
+        "grid_coord": [
+          58,
+          3
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 2,
+        "inverter_id": 2
+      },
+      {
+        "panel_id": "pva_32",
+        "grid_coord": [
+          48,
+          23
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 2,
+        "inverter_id": 2
+      },
+      {
+        "panel_id": "pva_33",
+        "grid_coord": [
+          45,
+          7
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 2,
+        "inverter_id": 2
+      },
+      {
+        "panel_id": "pva_34",
+        "grid_coord": [
+          46,
+          19
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 2,
+        "inverter_id": 2
+      },
+      {
+        "panel_id": "pva_35",
+        "grid_coord": [
+          48,
+          15
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 2,
+        "inverter_id": 2
+      },
+      {
+        "panel_id": "pva_36",
+        "grid_coord": [
+          47,
+          5
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 2,
+        "inverter_id": 2
+      },
+      {
+        "panel_id": "pva_37",
+        "grid_coord": [
+          46,
+          17
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 2,
+        "inverter_id": 2
+      },
+      {
+        "panel_id": "pva_38",
+        "grid_coord": [
+          46,
+          11
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 2,
+        "inverter_id": 2
+      },
+      {
+        "panel_id": "pva_39",
+        "grid_coord": [
+          50,
+          9
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 2,
+        "inverter_id": 2
+      },
+      {
+        "panel_id": "pva_40",
+        "grid_coord": [
+          44,
+          18
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 2,
+        "inverter_id": 2
+      },
+      {
+        "panel_id": "pva_41",
+        "grid_coord": [
+          50,
+          23
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 2,
+        "inverter_id": 2
+      },
+      {
+        "panel_id": "pva_42",
+        "grid_coord": [
+          58,
+          15
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 2,
+        "inverter_id": 2
+      },
+      {
+        "panel_id": "pva_43",
+        "grid_coord": [
+          57,
+          5
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 2,
+        "inverter_id": 2
+      },
+      {
+        "panel_id": "pva_44",
+        "grid_coord": [
+          55,
+          17
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 2,
+        "inverter_id": 2
+      },
+      {
+        "panel_id": "pva_45",
+        "grid_coord": [
+          51,
+          25
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 2,
+        "inverter_id": 2
+      },
+      {
+        "panel_id": "pva_46",
+        "grid_coord": [
+          46,
+          11
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 2,
+        "inverter_id": 2
+      },
+      {
+        "panel_id": "pva_47",
+        "grid_coord": [
+          56,
+          23
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 2,
+        "inverter_id": 2
+      },
+      {
+        "panel_id": "pva_48",
+        "grid_coord": [
+          50,
+          4
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 2,
+        "inverter_id": 2
+      },
+      {
+        "panel_id": "pva_49",
+        "grid_coord": [
+          56,
+          2
+        ],
+        "cut_spec": [
+          2.0,
+          3.0
+        ],
+        "zone_id": 2,
+        "inverter_id": 2
+      }
+    ],
+    "zone_summary": [
+      {
+        "zone_id": 1,
+        "inverter_id": 1,
+        "pva_count": 25,
+        "perimeter": 100.0,
+        "total_power": 7.5,
+        "centroid": [
+          150.0,
+          520.0
+        ],
+        "id": 1
+      },
+      {
+        "zone_id": 2,
+        "inverter_id": 2,
+        "pva_count": 25,
+        "perimeter": 100.0,
+        "total_power": 7.5,
+        "centroid": [
+          140.0,
+          500.0
+        ],
+        "id": 2
+      }
+    ],
+    "constraint_satisfaction": true,
+    "total_pva_count": 50,
+    "total_perimeter": 200.0,
+    "solver_method": "default",
+    "optimization_history": [
+      {
+        "iteration": 1,
+        "lb": 9.0,
+        "ub": null,
+        "gap": null,
+        "feasible": false,
+        "total_perimeter": null,
+        "n_cuts": 1,
+        "time": 4.733443737030029
+      }
+    ]
+  },
+  "module2_output": {
+    "instance_id": "r54",
+    "module1_output": {
+      "instance_id": "r54",
+      "cut_result": [
+        {
+          "material_id": "mat_0",
+          "is_used": true,
+          "cuts": [
+            {
+              "spec_l": 2.0,
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "material_id": "mat_1",
+          "is_used": true,
+          "cuts": [
+            {
+              "spec_l": 2.0,
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "material_id": "mat_2",
+          "is_used": true,
+          "cuts": [
+            {
+              "spec_l": 2.0,
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "material_id": "mat_3",
+          "is_used": true,
+          "cuts": [
+            {
+              "spec_l": 2.0,
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "material_id": "mat_4",
+          "is_used": true,
+          "cuts": [
+            {
+              "spec_l": 2.0,
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "material_id": "mat_5",
+          "is_used": true,
+          "cuts": [
+            {
+              "spec_l": 2.0,
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "material_id": "mat_6",
+          "is_used": true,
+          "cuts": [
+            {
+              "spec_l": 2.0,
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "material_id": "mat_7",
+          "is_used": true,
+          "cuts": [
+            {
+              "spec_l": 2.0,
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "material_id": "mat_8",
+          "is_used": true,
+          "cuts": [
+            {
+              "spec_l": 2.0,
+              "quantity": 6
+            }
+          ]
+        },
+        {
+          "material_id": "mat_9",
+          "is_used": false,
+          "cuts": []
+        },
+        {
+          "material_id": "mat_10",
+          "is_used": false,
+          "cuts": []
+        },
+        {
+          "material_id": "mat_11",
+          "is_used": false,
+          "cuts": []
+        },
+        {
+          "material_id": "mat_12",
+          "is_used": false,
+          "cuts": []
+        },
+        {
+          "material_id": "mat_13",
+          "is_used": false,
+          "cuts": []
+        }
+      ],
+      "partition_result": [
+        {
+          "panel_id": "pva_0",
+          "grid_coord": [
+            47,
+            19
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 1,
+          "inverter_id": 1
+        },
+        {
+          "panel_id": "pva_1",
+          "grid_coord": [
+            47,
+            23
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 1,
+          "inverter_id": 1
+        },
+        {
+          "panel_id": "pva_2",
+          "grid_coord": [
+            54,
+            25
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 1,
+          "inverter_id": 1
+        },
+        {
+          "panel_id": "pva_3",
+          "grid_coord": [
+            54,
+            16
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 1,
+          "inverter_id": 1
+        },
+        {
+          "panel_id": "pva_4",
+          "grid_coord": [
+            46,
+            5
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 1,
+          "inverter_id": 1
+        },
+        {
+          "panel_id": "pva_5",
+          "grid_coord": [
+            53,
+            7
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 1,
+          "inverter_id": 1
+        },
+        {
+          "panel_id": "pva_6",
+          "grid_coord": [
+            49,
+            3
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 1,
+          "inverter_id": 1
+        },
+        {
+          "panel_id": "pva_7",
+          "grid_coord": [
+            48,
+            12
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 1,
+          "inverter_id": 1
+        },
+        {
+          "panel_id": "pva_8",
+          "grid_coord": [
+            57,
+            22
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 1,
+          "inverter_id": 1
+        },
+        {
+          "panel_id": "pva_9",
+          "grid_coord": [
+            56,
+            6
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 1,
+          "inverter_id": 1
+        },
+        {
+          "panel_id": "pva_10",
+          "grid_coord": [
+            58,
+            15
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 1,
+          "inverter_id": 1
+        },
+        {
+          "panel_id": "pva_11",
+          "grid_coord": [
+            54,
+            21
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 1,
+          "inverter_id": 1
+        },
+        {
+          "panel_id": "pva_12",
+          "grid_coord": [
+            53,
+            9
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 1,
+          "inverter_id": 1
+        },
+        {
+          "panel_id": "pva_13",
+          "grid_coord": [
+            49,
+            22
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 1,
+          "inverter_id": 1
+        },
+        {
+          "panel_id": "pva_14",
+          "grid_coord": [
+            45,
+            13
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 1,
+          "inverter_id": 1
+        },
+        {
+          "panel_id": "pva_15",
+          "grid_coord": [
+            58,
+            13
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 1,
+          "inverter_id": 1
+        },
+        {
+          "panel_id": "pva_16",
+          "grid_coord": [
+            51,
+            17
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 1,
+          "inverter_id": 1
+        },
+        {
+          "panel_id": "pva_17",
+          "grid_coord": [
+            45,
+            26
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 1,
+          "inverter_id": 1
+        },
+        {
+          "panel_id": "pva_18",
+          "grid_coord": [
+            57,
+            14
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 1,
+          "inverter_id": 1
+        },
+        {
+          "panel_id": "pva_19",
+          "grid_coord": [
+            52,
+            20
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 1,
+          "inverter_id": 1
+        },
+        {
+          "panel_id": "pva_20",
+          "grid_coord": [
+            58,
+            20
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 1,
+          "inverter_id": 1
+        },
+        {
+          "panel_id": "pva_21",
+          "grid_coord": [
+            49,
+            7
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 1,
+          "inverter_id": 1
+        },
+        {
+          "panel_id": "pva_22",
+          "grid_coord": [
+            49,
+            16
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 1,
+          "inverter_id": 1
+        },
+        {
+          "panel_id": "pva_23",
+          "grid_coord": [
+            48,
+            11
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 1,
+          "inverter_id": 1
+        },
+        {
+          "panel_id": "pva_24",
+          "grid_coord": [
+            51,
+            7
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 1,
+          "inverter_id": 1
+        },
+        {
+          "panel_id": "pva_25",
+          "grid_coord": [
+            45,
+            15
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 2,
+          "inverter_id": 2
+        },
+        {
+          "panel_id": "pva_26",
+          "grid_coord": [
+            47,
+            15
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 2,
+          "inverter_id": 2
+        },
+        {
+          "panel_id": "pva_27",
+          "grid_coord": [
+            56,
+            17
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 2,
+          "inverter_id": 2
+        },
+        {
+          "panel_id": "pva_28",
+          "grid_coord": [
+            49,
+            16
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 2,
+          "inverter_id": 2
+        },
+        {
+          "panel_id": "pva_29",
+          "grid_coord": [
+            58,
+            8
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 2,
+          "inverter_id": 2
+        },
+        {
+          "panel_id": "pva_30",
+          "grid_coord": [
+            50,
+            25
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 2,
+          "inverter_id": 2
+        },
+        {
+          "panel_id": "pva_31",
+          "grid_coord": [
+            58,
+            3
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 2,
+          "inverter_id": 2
+        },
+        {
+          "panel_id": "pva_32",
+          "grid_coord": [
+            48,
+            23
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 2,
+          "inverter_id": 2
+        },
+        {
+          "panel_id": "pva_33",
+          "grid_coord": [
+            45,
+            7
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 2,
+          "inverter_id": 2
+        },
+        {
+          "panel_id": "pva_34",
+          "grid_coord": [
+            46,
+            19
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 2,
+          "inverter_id": 2
+        },
+        {
+          "panel_id": "pva_35",
+          "grid_coord": [
+            48,
+            15
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 2,
+          "inverter_id": 2
+        },
+        {
+          "panel_id": "pva_36",
+          "grid_coord": [
+            47,
+            5
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 2,
+          "inverter_id": 2
+        },
+        {
+          "panel_id": "pva_37",
+          "grid_coord": [
+            46,
+            17
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 2,
+          "inverter_id": 2
+        },
+        {
+          "panel_id": "pva_38",
+          "grid_coord": [
+            46,
+            11
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 2,
+          "inverter_id": 2
+        },
+        {
+          "panel_id": "pva_39",
+          "grid_coord": [
+            50,
+            9
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 2,
+          "inverter_id": 2
+        },
+        {
+          "panel_id": "pva_40",
+          "grid_coord": [
+            44,
+            18
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 2,
+          "inverter_id": 2
+        },
+        {
+          "panel_id": "pva_41",
+          "grid_coord": [
+            50,
+            23
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 2,
+          "inverter_id": 2
+        },
+        {
+          "panel_id": "pva_42",
+          "grid_coord": [
+            58,
+            15
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 2,
+          "inverter_id": 2
+        },
+        {
+          "panel_id": "pva_43",
+          "grid_coord": [
+            57,
+            5
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 2,
+          "inverter_id": 2
+        },
+        {
+          "panel_id": "pva_44",
+          "grid_coord": [
+            55,
+            17
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 2,
+          "inverter_id": 2
+        },
+        {
+          "panel_id": "pva_45",
+          "grid_coord": [
+            51,
+            25
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 2,
+          "inverter_id": 2
+        },
+        {
+          "panel_id": "pva_46",
+          "grid_coord": [
+            46,
+            11
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 2,
+          "inverter_id": 2
+        },
+        {
+          "panel_id": "pva_47",
+          "grid_coord": [
+            56,
+            23
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 2,
+          "inverter_id": 2
+        },
+        {
+          "panel_id": "pva_48",
+          "grid_coord": [
+            50,
+            4
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 2,
+          "inverter_id": 2
+        },
+        {
+          "panel_id": "pva_49",
+          "grid_coord": [
+            56,
+            2
+          ],
+          "cut_spec": [
+            2.0,
+            3.0
+          ],
+          "zone_id": 2,
+          "inverter_id": 2
+        }
+      ],
+      "zone_summary": [
+        {
+          "zone_id": 1,
+          "inverter_id": 1,
+          "pva_count": 25,
+          "perimeter": 100.0,
+          "total_power": 7.5,
+          "centroid": [
+            150.0,
+            520.0
+          ],
+          "id": 1
+        },
+        {
+          "zone_id": 2,
+          "inverter_id": 2,
+          "pva_count": 25,
+          "perimeter": 100.0,
+          "total_power": 7.5,
+          "centroid": [
+            140.0,
+            500.0
+          ],
+          "id": 2
+        }
+      ],
+      "constraint_satisfaction": true,
+      "total_pva_count": 50,
+      "total_perimeter": 200.0,
+      "solver_method": "default",
+      "optimization_history": [
+        {
+          "iteration": 1,
+          "lb": 9.0,
+          "ub": null,
+          "gap": null,
+          "feasible": false,
+          "total_perimeter": null,
+          "n_cuts": 1,
+          "time": 4.733443737030029
+        }
+      ]
+    },
+    "equipment_selection": [
+      {
+        "transformer_id": "box_1",
+        "install_coord": [
+          140.0,
+          500.0
+        ],
+        "Q_box": 1600,
+        "connected_inverters": [
+          1,
+          2
+        ],
+        "cost": {
+          "purchase": 30.0,
+          "installation": 5.0
+        }
+      }
+    ],
+    "cable_routes": [
+      {
+        "route_id": "route_heur_1_1",
+        "from_device": "1",
+        "to_device": "box_1",
+        "path_coords": [
+          [
+            150.0,
+            520.0
+          ],
+          [
+            140.0,
+            520.0
+          ],
+          [
+            140.0,
+            510.0
+          ],
+          [
+            140.0,
+            500.0
+          ]
+        ],
+        "cable_type": "35kV AC",
+        "length": 30.0,
+        "is_cotrench": true,
+        "trench_id": "trench_2",
+        "cost": {
+          "cable": 0.117116649459744,
+          "trenching": 1.8772125813404679
+        },
+        "cable_length": 33.46189984564114
+      },
+      {
+        "route_id": "route_init_0_1",
+        "from_device": "1",
+        "to_device": "box_1",
+        "path_coords": [
+          [
+            150.0,
+            520.0
+          ],
+          [
+            140.0,
+            520.0
+          ],
+          [
+            140.0,
+            510.0
+          ],
+          [
+            140.0,
+            500.0
+          ]
+        ],
+        "cable_type": "35kV AC",
+        "length": 30.0,
+        "is_cotrench": true,
+        "trench_id": "trench_2",
+        "cost": {
+          "cable": 0.1473988820336862,
+          "trenching": 2.3625935091685126
+        },
+        "cable_length": 42.11396629533891
+      },
+      {
+        "route_id": "route_init_sub_0",
+        "from_device": "box_0",
+        "to_device": "sub_01",
+        "path_coords": [
+          [
+            40.0,
+            40.0
+          ],
+          [
+            35.0,
+            35.0
+          ]
+        ],
+        "cable_type": "35kV AC",
+        "length": 10.04,
+        "is_cotrench": true,
+        "trench_id": "trench_3",
+        "cost": {
+          "cable": 0.036356372367588624,
+          "trenching": 0.5827407113776348
+        },
+        "cable_length": 10.387534962168179
+      },
+      {
+        "route_id": "route_init_sub_1",
+        "from_device": "box_1",
+        "to_device": "sub_01",
+        "path_coords": [
+          [
+            140.0,
+            500.0
+          ],
+          [
+            130.0,
+            500.0
+          ],
+          [
+            120.0,
+            500.0
+          ],
+          [
+            110.0,
+            500.0
+          ],
+          [
+            100.0,
+            500.0
+          ],
+          [
+            90.0,
+            500.0
+          ],
+          [
+            80.0,
+            500.0
+          ],
+          [
+            70.0,
+            500.0
+          ],
+          [
+            60.0,
+            500.0
+          ],
+          [
+            50.0,
+            500.0
+          ],
+          [
+            40.0,
+            500.0
+          ],
+          [
+            40.0,
+            490.0
+          ],
+          [
+            40.0,
+            480.0
+          ],
+          [
+            40.0,
+            470.0
+          ],
+          [
+            40.0,
+            460.0
+          ],
+          [
+            40.0,
+            450.0
+          ],
+          [
+            40.0,
+            440.0
+          ],
+          [
+            40.0,
+            430.0
+          ],
+          [
+            40.0,
+            420.0
+          ],
+          [
+            40.0,
+            410.0
+          ],
+          [
+            40.0,
+            400.0
+          ],
+          [
+            40.0,
+            390.0
+          ],
+          [
+            40.0,
+            380.0
+          ],
+          [
+            40.0,
+            370.0
+          ],
+          [
+            40.0,
+            360.0
+          ],
+          [
+            40.0,
+            350.0
+          ],
+          [
+            40.0,
+            340.0
+          ],
+          [
+            40.0,
+            330.0
+          ],
+          [
+            40.0,
+            320.0
+          ],
+          [
+            40.0,
+            310.0
+          ],
+          [
+            40.0,
+            300.0
+          ],
+          [
+            40.0,
+            290.0
+          ],
+          [
+            40.0,
+            280.0
+          ],
+          [
+            40.0,
+            270.0
+          ],
+          [
+            40.0,
+            260.0
+          ],
+          [
+            40.0,
+            250.0
+          ],
+          [
+            40.0,
+            240.0
+          ],
+          [
+            40.0,
+            230.0
+          ],
+          [
+            40.0,
+            220.0
+          ],
+          [
+            40.0,
+            210.0
+          ],
+          [
+            40.0,
+            200.0
+          ],
+          [
+            40.0,
+            190.0
+          ],
+          [
+            40.0,
+            180.0
+          ],
+          [
+            40.0,
+            170.0
+          ],
+          [
+            40.0,
+            160.0
+          ],
+          [
+            40.0,
+            150.0
+          ],
+          [
+            40.0,
+            140.0
+          ],
+          [
+            40.0,
+            130.0
+          ],
+          [
+            40.0,
+            120.0
+          ],
+          [
+            40.0,
+            110.0
+          ],
+          [
+            40.0,
+            100.0
+          ],
+          [
+            40.0,
+            90.0
+          ],
+          [
+            40.0,
+            80.0
+          ],
+          [
+            40.0,
+            70.0
+          ],
+          [
+            40.0,
+            60.0
+          ],
+          [
+            40.0,
+            50.0
+          ],
+          [
+            40.0,
+            40.0
+          ],
+          [
+            35.0,
+            35.0
+          ]
+        ],
+        "cable_type": "35kV AC",
+        "length": 570.21,
+        "is_cotrench": false,
+        "trench_id": "trench_59",
+        "cost": {
+          "cable": 2.242745674279823,
+          "trenching": 35.94800923631373
+        },
+        "cable_length": 640.7844783656636
+      }
+    ],
+    "trench_summary": [
+      {
+        "trench_id": "trench_0",
+        "from_coord": [
+          140.0,
+          520.0
+        ],
+        "to_coord": [
+          150.0,
+          520.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_1",
+        "from_coord": [
+          140.0,
+          510.0
+        ],
+        "to_coord": [
+          140.0,
+          520.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_2",
+        "from_coord": [
+          140.0,
+          500.0
+        ],
+        "to_coord": [
+          140.0,
+          510.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_3",
+        "from_coord": [
+          35.0,
+          35.0
+        ],
+        "to_coord": [
+          40.0,
+          40.0
+        ],
+        "length": 10.04,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_4",
+        "from_coord": [
+          130.0,
+          500.0
+        ],
+        "to_coord": [
+          140.0,
+          500.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_5",
+        "from_coord": [
+          120.0,
+          500.0
+        ],
+        "to_coord": [
+          130.0,
+          500.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_6",
+        "from_coord": [
+          110.0,
+          500.0
+        ],
+        "to_coord": [
+          120.0,
+          500.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_7",
+        "from_coord": [
+          100.0,
+          500.0
+        ],
+        "to_coord": [
+          110.0,
+          500.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_8",
+        "from_coord": [
+          90.0,
+          500.0
+        ],
+        "to_coord": [
+          100.0,
+          500.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_9",
+        "from_coord": [
+          80.0,
+          500.0
+        ],
+        "to_coord": [
+          90.0,
+          500.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_10",
+        "from_coord": [
+          70.0,
+          500.0
+        ],
+        "to_coord": [
+          80.0,
+          500.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_11",
+        "from_coord": [
+          60.0,
+          500.0
+        ],
+        "to_coord": [
+          70.0,
+          500.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_12",
+        "from_coord": [
+          50.0,
+          500.0
+        ],
+        "to_coord": [
+          60.0,
+          500.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_13",
+        "from_coord": [
+          40.0,
+          500.0
+        ],
+        "to_coord": [
+          50.0,
+          500.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_14",
+        "from_coord": [
+          40.0,
+          490.0
+        ],
+        "to_coord": [
+          40.0,
+          500.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_15",
+        "from_coord": [
+          40.0,
+          480.0
+        ],
+        "to_coord": [
+          40.0,
+          490.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_16",
+        "from_coord": [
+          40.0,
+          470.0
+        ],
+        "to_coord": [
+          40.0,
+          480.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_17",
+        "from_coord": [
+          40.0,
+          460.0
+        ],
+        "to_coord": [
+          40.0,
+          470.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_18",
+        "from_coord": [
+          40.0,
+          450.0
+        ],
+        "to_coord": [
+          40.0,
+          460.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_19",
+        "from_coord": [
+          40.0,
+          440.0
+        ],
+        "to_coord": [
+          40.0,
+          450.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_20",
+        "from_coord": [
+          40.0,
+          430.0
+        ],
+        "to_coord": [
+          40.0,
+          440.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_21",
+        "from_coord": [
+          40.0,
+          420.0
+        ],
+        "to_coord": [
+          40.0,
+          430.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_22",
+        "from_coord": [
+          40.0,
+          410.0
+        ],
+        "to_coord": [
+          40.0,
+          420.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_23",
+        "from_coord": [
+          40.0,
+          400.0
+        ],
+        "to_coord": [
+          40.0,
+          410.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_24",
+        "from_coord": [
+          40.0,
+          390.0
+        ],
+        "to_coord": [
+          40.0,
+          400.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_25",
+        "from_coord": [
+          40.0,
+          380.0
+        ],
+        "to_coord": [
+          40.0,
+          390.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_26",
+        "from_coord": [
+          40.0,
+          370.0
+        ],
+        "to_coord": [
+          40.0,
+          380.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_27",
+        "from_coord": [
+          40.0,
+          360.0
+        ],
+        "to_coord": [
+          40.0,
+          370.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_28",
+        "from_coord": [
+          40.0,
+          350.0
+        ],
+        "to_coord": [
+          40.0,
+          360.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_29",
+        "from_coord": [
+          40.0,
+          340.0
+        ],
+        "to_coord": [
+          40.0,
+          350.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_30",
+        "from_coord": [
+          40.0,
+          330.0
+        ],
+        "to_coord": [
+          40.0,
+          340.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_31",
+        "from_coord": [
+          40.0,
+          320.0
+        ],
+        "to_coord": [
+          40.0,
+          330.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_32",
+        "from_coord": [
+          40.0,
+          310.0
+        ],
+        "to_coord": [
+          40.0,
+          320.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_33",
+        "from_coord": [
+          40.0,
+          300.0
+        ],
+        "to_coord": [
+          40.0,
+          310.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_34",
+        "from_coord": [
+          40.0,
+          290.0
+        ],
+        "to_coord": [
+          40.0,
+          300.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_35",
+        "from_coord": [
+          40.0,
+          280.0
+        ],
+        "to_coord": [
+          40.0,
+          290.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_36",
+        "from_coord": [
+          40.0,
+          270.0
+        ],
+        "to_coord": [
+          40.0,
+          280.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_37",
+        "from_coord": [
+          40.0,
+          260.0
+        ],
+        "to_coord": [
+          40.0,
+          270.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_38",
+        "from_coord": [
+          40.0,
+          250.0
+        ],
+        "to_coord": [
+          40.0,
+          260.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_39",
+        "from_coord": [
+          40.0,
+          240.0
+        ],
+        "to_coord": [
+          40.0,
+          250.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_40",
+        "from_coord": [
+          40.0,
+          230.0
+        ],
+        "to_coord": [
+          40.0,
+          240.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_41",
+        "from_coord": [
+          40.0,
+          220.0
+        ],
+        "to_coord": [
+          40.0,
+          230.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_42",
+        "from_coord": [
+          40.0,
+          210.0
+        ],
+        "to_coord": [
+          40.0,
+          220.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_43",
+        "from_coord": [
+          40.0,
+          200.0
+        ],
+        "to_coord": [
+          40.0,
+          210.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_44",
+        "from_coord": [
+          40.0,
+          190.0
+        ],
+        "to_coord": [
+          40.0,
+          200.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_45",
+        "from_coord": [
+          40.0,
+          180.0
+        ],
+        "to_coord": [
+          40.0,
+          190.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_46",
+        "from_coord": [
+          40.0,
+          170.0
+        ],
+        "to_coord": [
+          40.0,
+          180.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_47",
+        "from_coord": [
+          40.0,
+          160.0
+        ],
+        "to_coord": [
+          40.0,
+          170.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_48",
+        "from_coord": [
+          40.0,
+          150.0
+        ],
+        "to_coord": [
+          40.0,
+          160.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_49",
+        "from_coord": [
+          40.0,
+          140.0
+        ],
+        "to_coord": [
+          40.0,
+          150.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_50",
+        "from_coord": [
+          40.0,
+          130.0
+        ],
+        "to_coord": [
+          40.0,
+          140.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_51",
+        "from_coord": [
+          40.0,
+          120.0
+        ],
+        "to_coord": [
+          40.0,
+          130.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_52",
+        "from_coord": [
+          40.0,
+          110.0
+        ],
+        "to_coord": [
+          40.0,
+          120.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_53",
+        "from_coord": [
+          40.0,
+          100.0
+        ],
+        "to_coord": [
+          40.0,
+          110.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_54",
+        "from_coord": [
+          40.0,
+          90.0
+        ],
+        "to_coord": [
+          40.0,
+          100.0
+        ],
+        "length": 10.0,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_55",
+        "from_coord": [
+          40.0,
+          80.0
+        ],
+        "to_coord": [
+          40.0,
+          90.0
+        ],
+        "length": 10.04,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_56",
+        "from_coord": [
+          40.0,
+          70.0
+        ],
+        "to_coord": [
+          40.0,
+          80.0
+        ],
+        "length": 10.05,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_57",
+        "from_coord": [
+          40.0,
+          60.0
+        ],
+        "to_coord": [
+          40.0,
+          70.0
+        ],
+        "length": 10.03,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_58",
+        "from_coord": [
+          40.0,
+          50.0
+        ],
+        "to_coord": [
+          40.0,
+          60.0
+        ],
+        "length": 10.02,
+        "cable_count": 1,
+        "cost": 0.2
+      },
+      {
+        "trench_id": "trench_59",
+        "from_coord": [
+          40.0,
+          40.0
+        ],
+        "to_coord": [
+          40.0,
+          50.0
+        ],
+        "length": 10.03,
+        "cable_count": 1,
+        "cost": 0.2
+      }
+    ],
+    "constraint_satisfaction": {
+      "trench_cable_count": true,
+      "transformer_capacity": true,
+      "route_continuity": true,
+      "cable_ampacity": true,
+      "共沟约束": "100%",
+      "箱变容量": "100%"
+    },
+    "total_cost": 49.24,
+    "algorithm_info": {
+      "algorithm": "分支定价算法",
+      "use_advanced": true,
+      "iterations": 0,
+      "column_generation": false
+    }
+  },
+  "total_cost_summary": {
+    "construction_cost": 78.31417361634118,
+    "operation_loss_cost": 0.002290016480298274,
+    "total_cost": 78.31451711881323,
+    "cost_breakdown": {
+      "box_purchase": 30.0,
+      "box_install": 5.0,
+      "cable": 2.5436175781408417,
+      "trenching": 40.77055603820035,
+      "loss": 0.00034350247204474127
+    }
+  },
+  "optimized_params": {
+    "cable_radius": 0.017499999999999998,
+    "trench_cable_count": 1.0,
+    "inverter_load_rate": 0.009375,
+    "lambda_weight": 0.4,
+    "reliability": 1.4658333333333333,
+    "efficiency": 0.9994514489841502
+  },
+  "loss_detail": [
+    {
+      "year": 1,
+      "P_loss": 5.363148697080696,
+      "loss_cost": 1.9863513692891466
+    },
+    {
+      "year": 2,
+      "P_loss": 5.363148697080696,
+      "loss_cost": 1.839214230823284
+    },
+    {
+      "year": 3,
+      "P_loss": 5.363148697080696,
+      "loss_cost": 1.7029761396511887
+    },
+    {
+      "year": 4,
+      "P_loss": 5.363148697080696,
+      "loss_cost": 1.5768297589362856
+    },
+    {
+      "year": 5,
+      "P_loss": 5.363148697080696,
+      "loss_cost": 1.4600275545706347
+    },
+    {
+      "year": 6,
+      "P_loss": 5.363148697080696,
+      "loss_cost": 1.3518773653431804
+    },
+    {
+      "year": 7,
+      "P_loss": 5.363148697080696,
+      "loss_cost": 1.2517383012436853
+    },
+    {
+      "year": 8,
+      "P_loss": 5.363148697080696,
+      "loss_cost": 1.1590169455960049
+    },
+    {
+      "year": 9,
+      "P_loss": 5.363148697080696,
+      "loss_cost": 1.0731638385148192
+    },
+    {
+      "year": 10,
+      "P_loss": 5.363148697080696,
+      "loss_cost": 0.9936702208470547
+    },
+    {
+      "year": 11,
+      "P_loss": 5.363148697080696,
+      "loss_cost": 0.9200650193028285
+    },
+    {
+      "year": 12,
+      "P_loss": 5.363148697080696,
+      "loss_cost": 0.8519120549100263
+    },
+    {
+      "year": 13,
+      "P_loss": 5.363148697080696,
+      "loss_cost": 0.7888074582500243
+    },
+    {
+      "year": 14,
+      "P_loss": 5.363148697080696,
+      "loss_cost": 0.7303772761574299
+    },
+    {
+      "year": 15,
+      "P_loss": 5.363148697080696,
+      "loss_cost": 0.6762752557013239
+    },
+    {
+      "year": 16,
+      "P_loss": 5.363148697080696,
+      "loss_cost": 0.6261807923160406
+    },
+    {
+      "year": 17,
+      "P_loss": 5.363148697080696,
+      "loss_cost": 0.5797970299222598
+    },
+    {
+      "year": 18,
+      "P_loss": 5.363148697080696,
+      "loss_cost": 0.5368491017798701
+    },
+    {
+      "year": 19,
+      "P_loss": 5.363148697080696,
+      "loss_cost": 0.49708250164802786
+    },
+    {
+      "year": 20,
+      "P_loss": 5.363148697080696,
+      "loss_cost": 0.46026157560002573
+    },
+    {
+      "year": 21,
+      "P_loss": 5.363148697080696,
+      "loss_cost": 0.4261681255555794
+    },
+    {
+      "year": 22,
+      "P_loss": 5.363148697080696,
+      "loss_cost": 0.39460011625516606
+    },
+    {
+      "year": 23,
+      "P_loss": 5.363148697080696,
+      "loss_cost": 0.36537047801404265
+    },
+    {
+      "year": 24,
+      "P_loss": 5.363148697080696,
+      "loss_cost": 0.33830599816115053
+    },
+    {
+      "year": 25,
+      "P_loss": 5.363148697080696,
+      "loss_cost": 0.3132462945936579
+    }
+  ],
+  "constraint_satisfaction": {
+    "电缆容量约束": "100%",
+    "电力损耗约束": "100%",
+    "全流程耦合约束": "100%"
+  },
+  "calculation_params": {
+    "current": 26.811932005710176,
+    "cable_radius": 0.04,
+    "cable_length": 726.7478794688119,
+    "rho": 1.72e-08,
+    "lambda_weight": 0.15000000000000008,
+    "inverter_count": 1.0
+  },
+  "performance_metrics": {
+    "convergence_iterations": 150,
+    "final_epsilon": 0.038460227226690825,
+    "final_temperature": 0.22145178723886094,
+    "best_cost": 49.245116074711994,
+    "reliability": 1.6325,
+    "efficiency": 0.9998808189178426,
+    "optimization_history": [
+      {
+        "iteration": 0,
+        "cost": 49.24663854613577,
+        "efficiency": 0.9992533611173154,
+        "reliability": 1.4324999999999999,
+        "epsilon": 0.095,
+        "temperature": 0.99
+      },
+      {
+        "iteration": 1,
+        "cost": 49.245116074711994,
+        "efficiency": 0.9994514489841502,
+        "reliability": 1.4658333333333333,
+        "epsilon": 0.095,
+        "temperature": 0.9801
+      },
+      {
+        "iteration": 2,
+        "cost": 74.28227557562663,
+        "efficiency": 0.9994353623501362,
+        "reliability": 1.4658333333333333,
+        "epsilon": 0.095,
+        "temperature": 0.9702989999999999
+      },
+      {
+        "iteration": 3,
+        "cost": 75.43472292228653,
+        "efficiency": 0.9994187972415249,
+        "reliability": 1.4658333333333333,
+        "epsilon": 0.095,
+        "temperature": 0.96059601
+      },
+      {
+        "iteration": 4,
+        "cost": 75.43472292228653,
+        "efficiency": 0.9994187972415249,
+        "reliability": 1.4658333333333333,
+        "epsilon": 0.095,
+        "temperature": 0.9509900498999999
+      },
+      {
+        "iteration": 5,
+        "cost": 75.43472292228653,
+        "efficiency": 0.9994187972415249,
+        "reliability": 1.4658333333333333,
+        "epsilon": 0.095,
+        "temperature": 0.9414801494009999
+      },
+      {
+        "iteration": 6,
+        "cost": 75.43367596195586,
+        "efficiency": 0.9995550166380425,
+        "reliability": 1.4991666666666665,
+        "epsilon": 0.095,
+        "temperature": 0.9320653479069899
+      },
+      {
+        "iteration": 7,
+        "cost": 75.43295816939994,
+        "efficiency": 0.9996484082078361,
+        "reliability": 1.5325,
+        "epsilon": 0.095,
+        "temperature": 0.92274469442792
+      },
+      {
+        "iteration": 8,
+        "cost": 75.43308239601632,
+        "efficiency": 0.999632245155407,
+        "reliability": 1.5258333333333332,
+        "epsilon": 0.095,
+        "temperature": 0.9135172474836407
+      },
+      {
+        "iteration": 9,
+        "cost": 74.08779237577258,
+        "efficiency": 0.9996444810991691,
+        "reliability": 1.5258333333333332,
+        "epsilon": 0.095,
+        "temperature": 0.9043820750088043
+      },
+      {
+        "iteration": 10,
+        "cost": 92.08779237577258,
+        "efficiency": 0.9996444810991691,
+        "reliability": 1.5295833333333333,
+        "epsilon": 0.095,
+        "temperature": 0.8953382542587163
+      },
+      {
+        "iteration": 11,
+        "cost": 91.66109147438006,
+        "efficiency": 0.9996483621122995,
+        "reliability": 1.5295833333333333,
+        "epsilon": 0.095,
+        "temperature": 0.8863848717161291
+      },
+      {
+        "iteration": 12,
+        "cost": 91.66109147438006,
+        "efficiency": 0.9996483621122995,
+        "reliability": 1.5295833333333333,
+        "epsilon": 0.09025,
+        "temperature": 0.8775210229989678
+      },
+      {
+        "iteration": 13,
+        "cost": 91.66056805749321,
+        "efficiency": 0.999716463577431,
+        "reliability": 1.5629166666666667,
+        "epsilon": 0.09025,
+        "temperature": 0.8687458127689781
+      },
+      {
+        "iteration": 14,
+        "cost": 91.66018318237126,
+        "efficiency": 0.9997665394545308,
+        "reliability": 1.59625,
+        "epsilon": 0.09025,
+        "temperature": 0.8600583546412883
+      },
+      {
+        "iteration": 15,
+        "cost": 91.66018318237126,
+        "efficiency": 0.9997665394545308,
+        "reliability": 1.59625,
+        "epsilon": 0.09025,
+        "temperature": 0.8514577710948754
+      },
+      {
+        "iteration": 16,
+        "cost": 90.37333566801198,
+        "efficiency": 0.9997743104503696,
+        "reliability": 1.59625,
+        "epsilon": 0.09025,
+        "temperature": 0.8429431933839266
+      },
+      {
+        "iteration": 17,
+        "cost": 90.3735524947007,
+        "efficiency": 0.9997743104503696,
+        "reliability": 1.59625,
+        "epsilon": 0.09025,
+        "temperature": 0.8345137614500874
+      },
+      {
+        "iteration": 18,
+        "cost": 90.3735524947007,
+        "efficiency": 0.9997743104503696,
+        "reliability": 1.59625,
+        "epsilon": 0.09025,
+        "temperature": 0.8261686238355865
+      },
+      {
+        "iteration": 19,
+        "cost": 89.7353287313987,
+        "efficiency": 0.9997781645242826,
+        "reliability": 1.59625,
+        "epsilon": 0.09025,
+        "temperature": 0.8179069375972307
+      },
+      {
+        "iteration": 20,
+        "cost": 89.7353287313987,
+        "efficiency": 0.9997781645242826,
+        "reliability": 1.59625,
+        "epsilon": 0.09025,
+        "temperature": 0.8097278682212583
+      },
+      {
+        "iteration": 21,
+        "cost": 89.7353287313987,
+        "efficiency": 0.9997781645242826,
+        "reliability": 1.59625,
+        "epsilon": 0.0857375,
+        "temperature": 0.8016305895390458
+      },
+      {
+        "iteration": 22,
+        "cost": 89.73501740265371,
+        "efficiency": 0.9998141705696088,
+        "reliability": 1.6295833333333334,
+        "epsilon": 0.0857375,
+        "temperature": 0.7936142836436553
+      },
+      {
+        "iteration": 23,
+        "cost": 89.982338095416,
+        "efficiency": 0.9998129194618998,
+        "reliability": 1.6295833333333334,
+        "epsilon": 0.0857375,
+        "temperature": 0.7856781408072188
+      },
+      {
+        "iteration": 24,
+        "cost": 89.98228462459306,
+        "efficiency": 0.9998191035130203,
+        "reliability": 1.63625,
+        "epsilon": 0.0857375,
+        "temperature": 0.7778213593991465
+      },
+      {
+        "iteration": 25,
+        "cost": 89.98228462459306,
+        "efficiency": 0.9998191035130203,
+        "reliability": 1.63625,
+        "epsilon": 0.08145062499999998,
+        "temperature": 0.7700431458051551
+      },
+      {
+        "iteration": 26,
+        "cost": 89.98228462459306,
+        "efficiency": 0.9998191035130203,
+        "reliability": 1.63625,
+        "epsilon": 0.07737809374999999,
+        "temperature": 0.7623427143471035
+      },
+      {
+        "iteration": 27,
+        "cost": 89.98228462459306,
+        "efficiency": 0.9998191035130203,
+        "reliability": 1.63625,
+        "epsilon": 0.07737809374999999,
+        "temperature": 0.7547192872036325
+      },
+      {
+        "iteration": 28,
+        "cost": 89.982110831937,
+        "efficiency": 0.9998191035130203,
+        "reliability": 1.63625,
+        "epsilon": 0.07737809374999999,
+        "temperature": 0.7471720943315961
+      },
+      {
+        "iteration": 29,
+        "cost": 89.37220111890556,
+        "efficiency": 0.9998220868615091,
+        "reliability": 1.63625,
+        "epsilon": 0.07737809374999999,
+        "temperature": 0.7397003733882802
+      },
+      {
+        "iteration": 30,
+        "cost": 89.3719988390664,
+        "efficiency": 0.9998484053731201,
+        "reliability": 1.6362500000000002,
+        "epsilon": 0.07737809374999999,
+        "temperature": 0.7323033696543974
+      },
+      {
+        "iteration": 31,
+        "cost": 88.13633146162458,
+        "efficiency": 0.999853555503468,
+        "reliability": 1.6362500000000002,
+        "epsilon": 0.07699120328124999,
+        "temperature": 0.7249803359578534
+      },
+      {
+        "iteration": 32,
+        "cost": 88.13619076802436,
+        "efficiency": 0.999853555503468,
+        "reliability": 1.6362500000000002,
+        "epsilon": 0.07660624726484373,
+        "temperature": 0.7177305325982748
+      },
+      {
+        "iteration": 33,
+        "cost": 88.13605509919559,
+        "efficiency": 0.999873728980031,
+        "reliability": 1.6362500000000002,
+        "epsilon": 0.07622321602851952,
+        "temperature": 0.7105532272722921
+      },
+      {
+        "iteration": 34,
+        "cost": 88.13594564850756,
+        "efficiency": 0.9998900039114937,
+        "reliability": 1.6362500000000002,
+        "epsilon": 0.07584209994837691,
+        "temperature": 0.7034476949995692
+      },
+      {
+        "iteration": 35,
+        "cost": 88.33814490104147,
+        "efficiency": 0.999889370909408,
+        "reliability": 1.6362500000000002,
+        "epsilon": 0.07546288944863502,
+        "temperature": 0.6964132180495735
+      },
+      {
+        "iteration": 36,
+        "cost": 88.338125451094,
+        "efficiency": 0.9998922630480298,
+        "reliability": 1.6362500000000002,
+        "epsilon": 0.07508557500139185,
+        "temperature": 0.6894490858690777
+      },
+      {
+        "iteration": 37,
+        "cost": 88.33805480817634,
+        "efficiency": 0.9999027674008469,
+        "reliability": 1.6362500000000002,
+        "epsilon": 0.0747101471263849,
+        "temperature": 0.682554595010387
+      },
+      {
+        "iteration": 38,
+        "cost": 70.33805480817634,
+        "efficiency": 0.9999027674008469,
+        "reliability": 1.6325,
+        "epsilon": 0.07433659639075296,
+        "temperature": 0.6757290490602831
+      },
+      {
+        "iteration": 39,
+        "cost": 70.33805480817634,
+        "efficiency": 0.9999027674008469,
+        "reliability": 1.6325,
+        "epsilon": 0.0739649134087992,
+        "temperature": 0.6689717585696803
+      },
+      {
+        "iteration": 40,
+        "cost": 71.20904742943435,
+        "efficiency": 0.9999003708660952,
+        "reliability": 1.6325,
+        "epsilon": 0.0735950888417552,
+        "temperature": 0.6622820409839835
+      },
+      {
+        "iteration": 41,
+        "cost": 70.6805457300842,
+        "efficiency": 0.9999018250376437,
+        "reliability": 1.6325,
+        "epsilon": 0.07322711339754642,
+        "temperature": 0.6556592205741436
+      },
+      {
+        "iteration": 42,
+        "cost": 70.6805457300842,
+        "efficiency": 0.9999018250376437,
+        "reliability": 1.6325,
+        "epsilon": 0.07286097783055868,
+        "temperature": 0.6491026283684022
+      },
+      {
+        "iteration": 43,
+        "cost": 70.68045141046666,
+        "efficiency": 0.9999018250376437,
+        "reliability": 1.6325,
+        "epsilon": 0.0724966729414059,
+        "temperature": 0.6426116020847181
+      },
+      {
+        "iteration": 44,
+        "cost": 70.92583031279592,
+        "efficiency": 0.9999011498762165,
+        "reliability": 1.6325,
+        "epsilon": 0.07213418957669887,
+        "temperature": 0.6361854860638709
+      },
+      {
+        "iteration": 45,
+        "cost": 70.92583031279592,
+        "efficiency": 0.9999011498762165,
+        "reliability": 1.6325,
+        "epsilon": 0.07177351862881537,
+        "temperature": 0.6298236312032323
+      },
+      {
+        "iteration": 46,
+        "cost": 71.18675799972054,
+        "efficiency": 0.9999004319322211,
+        "reliability": 1.6325,
+        "epsilon": 0.0714146510356713,
+        "temperature": 0.6235253948912
+      },
+      {
+        "iteration": 47,
+        "cost": 71.18675799972054,
+        "efficiency": 0.9999004319322211,
+        "reliability": 1.6325,
+        "epsilon": 0.07105757778049294,
+        "temperature": 0.617290140942288
+      },
+      {
+        "iteration": 48,
+        "cost": 71.50476422336247,
+        "efficiency": 0.9998995569363116,
+        "reliability": 1.6325,
+        "epsilon": 0.07070228989159048,
+        "temperature": 0.6111172395328651
+      },
+      {
+        "iteration": 49,
+        "cost": 71.50466772471226,
+        "efficiency": 0.9998995569363116,
+        "reliability": 1.6325,
+        "epsilon": 0.07034877844213253,
+        "temperature": 0.6050060671375365
+      },
+      {
+        "iteration": 50,
+        "cost": 71.50466772471226,
+        "efficiency": 0.9998995569363116,
+        "reliability": 1.6325,
+        "epsilon": 0.06999703454992186,
+        "temperature": 0.5989560064661611
+      },
+      {
+        "iteration": 51,
+        "cost": 71.50466772471226,
+        "efficiency": 0.9998995569363116,
+        "reliability": 1.6325,
+        "epsilon": 0.06964704937717225,
+        "temperature": 0.5929664464014994
+      },
+      {
+        "iteration": 52,
+        "cost": 71.50466772471226,
+        "efficiency": 0.9998995569363116,
+        "reliability": 1.6325,
+        "epsilon": 0.06929881413028639,
+        "temperature": 0.5870367819374844
+      },
+      {
+        "iteration": 53,
+        "cost": 71.50476422336247,
+        "efficiency": 0.9998995569363116,
+        "reliability": 1.6325,
+        "epsilon": 0.06895232005963496,
+        "temperature": 0.5811664141181095
+      },
+      {
+        "iteration": 54,
+        "cost": 71.50466772471226,
+        "efficiency": 0.9998995569363116,
+        "reliability": 1.6325,
+        "epsilon": 0.06860755845933679,
+        "temperature": 0.5753547499769285
+      },
+      {
+        "iteration": 55,
+        "cost": 71.50466772471226,
+        "efficiency": 0.9998995569363116,
+        "reliability": 1.6325,
+        "epsilon": 0.0648512946336881,
+        "temperature": 0.5696012024771592
+      },
+      {
+        "iteration": 56,
+        "cost": 71.50466772471226,
+        "efficiency": 0.9998995569363116,
+        "reliability": 1.6325,
+        "epsilon": 0.06452703816051966,
+        "temperature": 0.5639051904523876
+      },
+      {
+        "iteration": 57,
+        "cost": 71.50457122606205,
+        "efficiency": 0.9998995569363116,
+        "reliability": 1.6325,
+        "epsilon": 0.06420440296971706,
+        "temperature": 0.5582661385478638
+      },
+      {
+        "iteration": 58,
+        "cost": 71.50458105992546,
+        "efficiency": 0.9998969979798741,
+        "reliability": 1.6325,
+        "epsilon": 0.06388338095486848,
+        "temperature": 0.5526834771623851
+      },
+      {
+        "iteration": 59,
+        "cost": 71.28238710546228,
+        "efficiency": 0.9998976249265614,
+        "reliability": 1.6325,
+        "epsilon": 0.06356396405009414,
+        "temperature": 0.5471566423907612
+      },
+      {
+        "iteration": 60,
+        "cost": 71.28237733145505,
+        "efficiency": 0.9999001683072922,
+        "reliability": 1.6325,
+        "epsilon": 0.06324614422984366,
+        "temperature": 0.5416850759668536
+      },
+      {
+        "iteration": 61,
+        "cost": 71.56487462207333,
+        "efficiency": 0.9998993910103017,
+        "reliability": 1.6325,
+        "epsilon": 0.06292991350869444,
+        "temperature": 0.536268225207185
+      },
+      {
+        "iteration": 62,
+        "cost": 71.56487462207333,
+        "efficiency": 0.9998993910103017,
+        "reliability": 1.6325,
+        "epsilon": 0.06261526394115097,
+        "temperature": 0.5309055429551132
+      },
+      {
+        "iteration": 63,
+        "cost": 71.56477796401305,
+        "efficiency": 0.9998993910103017,
+        "reliability": 1.6325,
+        "epsilon": 0.06230218762144521,
+        "temperature": 0.525596487525562
+      },
+      {
+        "iteration": 64,
+        "cost": 71.56477796401305,
+        "efficiency": 0.9998993910103017,
+        "reliability": 1.6325,
+        "epsilon": 0.061990676683337985,
+        "temperature": 0.5203405226503064
+      },
+      {
+        "iteration": 65,
+        "cost": 71.56477796401305,
+        "efficiency": 0.9998993910103017,
+        "reliability": 1.6325,
+        "epsilon": 0.061680723299921296,
+        "temperature": 0.5151371174238033
+      },
+      {
+        "iteration": 66,
+        "cost": 71.56477796401305,
+        "efficiency": 0.9998993910103017,
+        "reliability": 1.6325,
+        "epsilon": 0.06137231968342169,
+        "temperature": 0.5099857462495653
+      },
+      {
+        "iteration": 67,
+        "cost": 71.56477796401305,
+        "efficiency": 0.9998993910103017,
+        "reliability": 1.6325,
+        "epsilon": 0.06106545808500458,
+        "temperature": 0.5048858887870696
+      },
+      {
+        "iteration": 68,
+        "cost": 71.56477796401305,
+        "efficiency": 0.9998993910103017,
+        "reliability": 1.6325,
+        "epsilon": 0.06076013079457956,
+        "temperature": 0.4998370298991989
+      },
+      {
+        "iteration": 69,
+        "cost": 72.05797755617694,
+        "efficiency": 0.9998980339580933,
+        "reliability": 1.6325,
+        "epsilon": 0.06045633014060666,
+        "temperature": 0.49483865960020695
+      },
+      {
+        "iteration": 70,
+        "cost": 72.05797755617694,
+        "efficiency": 0.9998980339580933,
+        "reliability": 1.6325,
+        "epsilon": 0.05714634606540844,
+        "temperature": 0.4898902730042049
+      },
+      {
+        "iteration": 71,
+        "cost": 72.05797755617694,
+        "efficiency": 0.9998980339580933,
+        "reliability": 1.6325,
+        "epsilon": 0.056860614335081404,
+        "temperature": 0.48499137027416284
+      },
+      {
+        "iteration": 72,
+        "cost": 72.05797755617694,
+        "efficiency": 0.9998980339580933,
+        "reliability": 1.6325,
+        "epsilon": 0.056576311263405996,
+        "temperature": 0.4801414565714212
+      },
+      {
+        "iteration": 73,
+        "cost": 72.26537610698503,
+        "efficiency": 0.9998974632952908,
+        "reliability": 1.6325,
+        "epsilon": 0.05629342970708896,
+        "temperature": 0.475340042005707
+      },
+      {
+        "iteration": 74,
+        "cost": 73.16052644885023,
+        "efficiency": 0.9998950002645673,
+        "reliability": 1.6325,
+        "epsilon": 0.056011962558553514,
+        "temperature": 0.47058664158564995
+      },
+      {
+        "iteration": 75,
+        "cost": 72.04194174025373,
+        "efficiency": 0.9998980780810807,
+        "reliability": 1.6325,
+        "epsilon": 0.055731902745760745,
+        "temperature": 0.4658807751697934
+      },
+      {
+        "iteration": 76,
+        "cost": 73.14809697102788,
+        "efficiency": 0.9998950344646166,
+        "reliability": 1.6325,
+        "epsilon": 0.05545324323203194,
+        "temperature": 0.4612219674180955
+      },
+      {
+        "iteration": 77,
+        "cost": 74.56410577366606,
+        "efficiency": 0.9998911382775488,
+        "reliability": 1.6325,
+        "epsilon": 0.055175977015871784,
+        "temperature": 0.45660974774391455
+      },
+      {
+        "iteration": 78,
+        "cost": 73.67699072627235,
+        "efficiency": 0.9998935791989392,
+        "reliability": 1.6325,
+        "epsilon": 0.05490009713079243,
+        "temperature": 0.4520436502664754
+      },
+      {
+        "iteration": 79,
+        "cost": 75.45180502357469,
+        "efficiency": 0.9998886957487093,
+        "reliability": 1.6325,
+        "epsilon": 0.05462559664513846,
+        "temperature": 0.44752321376381066
+      },
+      {
+        "iteration": 80,
+        "cost": 74.04986348064858,
+        "efficiency": 0.999892553229326,
+        "reliability": 1.6325,
+        "epsilon": 0.05435246866191277,
+        "temperature": 0.44304798162617254
+      },
+      {
+        "iteration": 81,
+        "cost": 74.02566965083587,
+        "efficiency": 0.9998926197993124,
+        "reliability": 1.6325,
+        "epsilon": 0.054080706318603206,
+        "temperature": 0.4386175018099108
+      },
+      {
+        "iteration": 82,
+        "cost": 72.3763323404608,
+        "efficiency": 0.9998971579961704,
+        "reliability": 1.6325,
+        "epsilon": 0.05381030278701019,
+        "temperature": 0.4342313267918117
+      },
+      {
+        "iteration": 83,
+        "cost": 72.34757775037714,
+        "efficiency": 0.9998972371152139,
+        "reliability": 1.6325,
+        "epsilon": 0.05354125127307514,
+        "temperature": 0.4298890135238936
+      },
+      {
+        "iteration": 84,
+        "cost": 73.75017466665663,
+        "efficiency": 0.9998933778313195,
+        "reliability": 1.6325,
+        "epsilon": 0.053273545016709764,
+        "temperature": 0.42559012338865465
+      },
+      {
+        "iteration": 85,
+        "cost": 74.24394202521067,
+        "efficiency": 0.9998920192168862,
+        "reliability": 1.6325,
+        "epsilon": 0.05300717729162621,
+        "temperature": 0.4213342221547681
+      },
+      {
+        "iteration": 86,
+        "cost": 73.07378705894973,
+        "efficiency": 0.9998952389303783,
+        "reliability": 1.6325,
+        "epsilon": 0.05274214140516808,
+        "temperature": 0.41712087993322045
+      },
+      {
+        "iteration": 87,
+        "cost": 73.24089195941792,
+        "efficiency": 0.9998947791366602,
+        "reliability": 1.6325,
+        "epsilon": 0.05247843069814224,
+        "temperature": 0.41294967113388825
+      },
+      {
+        "iteration": 88,
+        "cost": 74.77172220826311,
+        "efficiency": 0.9998905670152333,
+        "reliability": 1.6325,
+        "epsilon": 0.052216038544651525,
+        "temperature": 0.40882017442254937
+      },
+      {
+        "iteration": 89,
+        "cost": 73.12283874698556,
+        "efficiency": 0.9998951039633129,
+        "reliability": 1.6325,
+        "epsilon": 0.05195495835192827,
+        "temperature": 0.4047319726783239
+      },
+      {
+        "iteration": 90,
+        "cost": 74.30336648154166,
+        "efficiency": 0.9998918557088643,
+        "reliability": 1.6325,
+        "epsilon": 0.051695183560168625,
+        "temperature": 0.40068465295154065
+      },
+      {
+        "iteration": 91,
+        "cost": 75.6565411869761,
+        "efficiency": 0.999888132411539,
+        "reliability": 1.6325,
+        "epsilon": 0.05143670764236778,
+        "temperature": 0.39667780642202527
+      },
+      {
+        "iteration": 92,
+        "cost": 74.46373172537375,
+        "efficiency": 0.9998914144594965,
+        "reliability": 1.6325,
+        "epsilon": 0.051179524104155945,
+        "temperature": 0.392711028357805
+      },
+      {
+        "iteration": 93,
+        "cost": 73.21453902808588,
+        "efficiency": 0.9998948516474738,
+        "reliability": 1.6325,
+        "epsilon": 0.050923626483635166,
+        "temperature": 0.38878391807422696
+      },
+      {
+        "iteration": 94,
+        "cost": 74.68959716000022,
+        "efficiency": 0.9998907929845566,
+        "reliability": 1.6325,
+        "epsilon": 0.05066900835121699,
+        "temperature": 0.3848960788934847
+      },
+      {
+        "iteration": 95,
+        "cost": 73.73015389595456,
+        "efficiency": 0.9998934329190193,
+        "reliability": 1.6325,
+        "epsilon": 0.0504156633094609,
+        "temperature": 0.38104711810454983
+      },
+      {
+        "iteration": 96,
+        "cost": 74.75846536011568,
+        "efficiency": 0.9998906034918146,
+        "reliability": 1.6325,
+        "epsilon": 0.050163584992913596,
+        "temperature": 0.37723664692350434
+      },
+      {
+        "iteration": 97,
+        "cost": 75.85776823903025,
+        "efficiency": 0.9998875787297846,
+        "reliability": 1.6325,
+        "epsilon": 0.049912767067949025,
+        "temperature": 0.37346428045426927
+      },
+      {
+        "iteration": 98,
+        "cost": 75.04204493966975,
+        "efficiency": 0.9998898232148217,
+        "reliability": 1.6325,
+        "epsilon": 0.04966320323260928,
+        "temperature": 0.36972963764972655
+      },
+      {
+        "iteration": 99,
+        "cost": 73.32535264434334,
+        "efficiency": 0.9998945467407686,
+        "reliability": 1.6325,
+        "epsilon": 0.049414887216446234,
+        "temperature": 0.36603234127322926
+      },
+      {
+        "iteration": 100,
+        "cost": 73.62128505378071,
+        "efficiency": 0.9998937324746253,
+        "reliability": 1.6325,
+        "epsilon": 0.049167812780364,
+        "temperature": 0.36237201786049694
+      },
+      {
+        "iteration": 101,
+        "cost": 73.47970529506026,
+        "efficiency": 0.9998941220352155,
+        "reliability": 1.6325,
+        "epsilon": 0.04892197371646218,
+        "temperature": 0.358748297681892
+      },
+      {
+        "iteration": 102,
+        "cost": 71.99108241520169,
+        "efficiency": 0.9998982180219088,
+        "reliability": 1.6325,
+        "epsilon": 0.04867736384787987,
+        "temperature": 0.35516081470507305
+      },
+      {
+        "iteration": 103,
+        "cost": 73.46057160927698,
+        "efficiency": 0.9998941746820769,
+        "reliability": 1.6325,
+        "epsilon": 0.048433977028640475,
+        "temperature": 0.3516092065580223
+      },
+      {
+        "iteration": 104,
+        "cost": 75.30600819868114,
+        "efficiency": 0.9998890969126728,
+        "reliability": 1.6325,
+        "epsilon": 0.04819180714349727,
+        "temperature": 0.34809311449244207
+      },
+      {
+        "iteration": 105,
+        "cost": 75.33971624779001,
+        "efficiency": 0.9998890041640509,
+        "reliability": 1.6325,
+        "epsilon": 0.04795084810777979,
+        "temperature": 0.34461218334751764
+      },
+      {
+        "iteration": 106,
+        "cost": 74.87727971103321,
+        "efficiency": 0.9998902765708685,
+        "reliability": 1.6325,
+        "epsilon": 0.04771109386724089,
+        "temperature": 0.34116606151404244
+      },
+      {
+        "iteration": 107,
+        "cost": 75.33479484857399,
+        "efficiency": 0.9998890177054159,
+        "reliability": 1.6325,
+        "epsilon": 0.04747253839790469,
+        "temperature": 0.337754400898902
+      },
+      {
+        "iteration": 108,
+        "cost": 76.89555749998972,
+        "efficiency": 0.9998847232241621,
+        "reliability": 1.6325,
+        "epsilon": 0.047235175705915164,
+        "temperature": 0.334376856889913
+      },
+      {
+        "iteration": 109,
+        "cost": 77.3207441740449,
+        "efficiency": 0.9998835533113637,
+        "reliability": 1.6325,
+        "epsilon": 0.04699899982738559,
+        "temperature": 0.33103308832101386
+      },
+      {
+        "iteration": 110,
+        "cost": 77.38837744156736,
+        "efficiency": 0.9998833672165727,
+        "reliability": 1.6325,
+        "epsilon": 0.04676400482824866,
+        "temperature": 0.3277227574378037
+      },
+      {
+        "iteration": 111,
+        "cost": 77.93199274540464,
+        "efficiency": 0.9998818714441504,
+        "reliability": 1.6325,
+        "epsilon": 0.04653018480410742,
+        "temperature": 0.3244455298634257
+      },
+      {
+        "iteration": 112,
+        "cost": 77.04792012218427,
+        "efficiency": 0.9998843039942271,
+        "reliability": 1.6325,
+        "epsilon": 0.04629753388008689,
+        "temperature": 0.3212010745647914
+      },
+      {
+        "iteration": 113,
+        "cost": 76.54468234322464,
+        "efficiency": 0.999885688666782,
+        "reliability": 1.6325,
+        "epsilon": 0.046066046210686454,
+        "temperature": 0.3179890638191435
+      },
+      {
+        "iteration": 114,
+        "cost": 77.86377143064539,
+        "efficiency": 0.9998820591569696,
+        "reliability": 1.6325,
+        "epsilon": 0.04583571597963302,
+        "temperature": 0.31480917318095203
+      },
+      {
+        "iteration": 115,
+        "cost": 78.92384922018509,
+        "efficiency": 0.9998791423238491,
+        "reliability": 1.6325,
+        "epsilon": 0.04560653739973485,
+        "temperature": 0.3116610814491425
+      },
+      {
+        "iteration": 116,
+        "cost": 78.8712883459732,
+        "efficiency": 0.9998792869465365,
+        "reliability": 1.6325,
+        "epsilon": 0.045378504712736176,
+        "temperature": 0.30854447063465107
+      },
+      {
+        "iteration": 117,
+        "cost": 77.67621202033801,
+        "efficiency": 0.9998825752318325,
+        "reliability": 1.6325,
+        "epsilon": 0.0451516121891725,
+        "temperature": 0.30545902592830454
+      },
+      {
+        "iteration": 118,
+        "cost": 77.90772309251797,
+        "efficiency": 0.9998819382227662,
+        "reliability": 1.6325,
+        "epsilon": 0.04492585412822663,
+        "temperature": 0.3024044356690215
+      },
+      {
+        "iteration": 119,
+        "cost": 76.31397338726465,
+        "efficiency": 0.9998863234688036,
+        "reliability": 1.6325,
+        "epsilon": 0.0447012248575855,
+        "temperature": 0.29938039131233124
+      },
+      {
+        "iteration": 120,
+        "cost": 77.06014666510634,
+        "efficiency": 0.9998842703525589,
+        "reliability": 1.6325,
+        "epsilon": 0.044477718733297575,
+        "temperature": 0.2963865873992079
+      },
+      {
+        "iteration": 121,
+        "cost": 78.17974648747708,
+        "efficiency": 0.9998811897429322,
+        "reliability": 1.6325,
+        "epsilon": 0.04425533013963109,
+        "temperature": 0.29342272152521587
+      },
+      {
+        "iteration": 122,
+        "cost": 78.68970503557152,
+        "efficiency": 0.9998797865779967,
+        "reliability": 1.6325,
+        "epsilon": 0.04403405348893293,
+        "temperature": 0.2904884943099637
+      },
+      {
+        "iteration": 123,
+        "cost": 76.88016578082596,
+        "efficiency": 0.9998847655748996,
+        "reliability": 1.6325,
+        "epsilon": 0.04381388322148827,
+        "temperature": 0.28758360936686406
+      },
+      {
+        "iteration": 124,
+        "cost": 78.4495691918717,
+        "efficiency": 0.9998804473183586,
+        "reliability": 1.6325,
+        "epsilon": 0.04359481380538083,
+        "temperature": 0.2847077732731954
+      },
+      {
+        "iteration": 125,
+        "cost": 79.90891899304545,
+        "efficiency": 0.9998764318773443,
+        "reliability": 1.6325,
+        "epsilon": 0.04337683973635392,
+        "temperature": 0.28186069554046345
+      },
+      {
+        "iteration": 126,
+        "cost": 81.04977568529337,
+        "efficiency": 0.999873292778857,
+        "reliability": 1.6325,
+        "epsilon": 0.04315995553767215,
+        "temperature": 0.2790420885850588
+      },
+      {
+        "iteration": 127,
+        "cost": 80.9770082778058,
+        "efficiency": 0.999873493000375,
+        "reliability": 1.6325,
+        "epsilon": 0.04294415575998379,
+        "temperature": 0.2762516676992082
+      },
+      {
+        "iteration": 128,
+        "cost": 79.62094833418692,
+        "efficiency": 0.9998772242365125,
+        "reliability": 1.6325,
+        "epsilon": 0.04272943498118387,
+        "temperature": 0.27348915102221616
+      },
+      {
+        "iteration": 129,
+        "cost": 81.37198237634547,
+        "efficiency": 0.999872406218307,
+        "reliability": 1.6325,
+        "epsilon": 0.042515787806277947,
+        "temperature": 0.270754259511994
+      },
+      {
+        "iteration": 130,
+        "cost": 80.44369301083428,
+        "efficiency": 0.9998749604319632,
+        "reliability": 1.6325,
+        "epsilon": 0.042303208867246554,
+        "temperature": 0.26804671691687404
+      },
+      {
+        "iteration": 131,
+        "cost": 80.37552849826801,
+        "efficiency": 0.9998751479884896,
+        "reliability": 1.6325,
+        "epsilon": 0.04209169282291032,
+        "temperature": 0.2653662497477053
+      },
+      {
+        "iteration": 132,
+        "cost": 78.82444723429036,
+        "efficiency": 0.9998794158311404,
+        "reliability": 1.6325,
+        "epsilon": 0.041881234358795774,
+        "temperature": 0.2627125872502282
+      },
+      {
+        "iteration": 133,
+        "cost": 79.61412971649489,
+        "efficiency": 0.9998772429981261,
+        "reliability": 1.6325,
+        "epsilon": 0.0416718281870018,
+        "temperature": 0.2600854613777259
+      },
+      {
+        "iteration": 134,
+        "cost": 78.04160548379016,
+        "efficiency": 0.9998815698416935,
+        "reliability": 1.6325,
+        "epsilon": 0.041463469046066785,
+        "temperature": 0.2574846067639487
+      },
+      {
+        "iteration": 135,
+        "cost": 78.90311434696424,
+        "efficiency": 0.9998791993764217,
+        "reliability": 1.6325,
+        "epsilon": 0.04125615170083645,
+        "temperature": 0.2549097606963092
+      },
+      {
+        "iteration": 136,
+        "cost": 78.45178356350849,
+        "efficiency": 0.9998804412254543,
+        "reliability": 1.6325,
+        "epsilon": 0.04104987094233227,
+        "temperature": 0.2523606630893461
+      },
+      {
+        "iteration": 137,
+        "cost": 76.70837121182018,
+        "efficiency": 0.9998852382723693,
+        "reliability": 1.6325,
+        "epsilon": 0.04084462158762061,
+        "temperature": 0.24983705645845267
+      },
+      {
+        "iteration": 138,
+        "cost": 77.3330226954298,
+        "efficiency": 0.9998835195266752,
+        "reliability": 1.6325,
+        "epsilon": 0.0406403984796825,
+        "temperature": 0.24733868589386815
+      },
+      {
+        "iteration": 139,
+        "cost": 78.76135591715038,
+        "efficiency": 0.9998795894286303,
+        "reliability": 1.6325,
+        "epsilon": 0.04043719648728409,
+        "temperature": 0.24486529903492946
+      },
+      {
+        "iteration": 140,
+        "cost": 79.95194552087192,
+        "efficiency": 0.9998763134886727,
+        "reliability": 1.6325,
+        "epsilon": 0.04023501050484767,
+        "temperature": 0.24241664604458016
+      },
+      {
+        "iteration": 141,
+        "cost": 78.70479764178467,
+        "efficiency": 0.9998797450502767,
+        "reliability": 1.6325,
+        "epsilon": 0.04003383545232343,
+        "temperature": 0.23999247958413436
+      },
+      {
+        "iteration": 142,
+        "cost": 78.26148019962427,
+        "efficiency": 0.9998809648503808,
+        "reliability": 1.6325,
+        "epsilon": 0.03983366627506182,
+        "temperature": 0.23759255478829303
+      },
+      {
+        "iteration": 143,
+        "cost": 76.4122511886959,
+        "efficiency": 0.9998860530547368,
+        "reliability": 1.6325,
+        "epsilon": 0.03963449794368651,
+        "temperature": 0.2352166292404101
+      },
+      {
+        "iteration": 144,
+        "cost": 77.28658824270819,
+        "efficiency": 0.9998836472923458,
+        "reliability": 1.6325,
+        "epsilon": 0.03943632545396807,
+        "temperature": 0.232864462948006
+      },
+      {
+        "iteration": 145,
+        "cost": 76.85924704815638,
+        "efficiency": 0.9998848231333665,
+        "reliability": 1.6325,
+        "epsilon": 0.039239143826698235,
+        "temperature": 0.23053581831852593
+      },
+      {
+        "iteration": 146,
+        "cost": 78.54967228056466,
+        "efficiency": 0.9998801718819638,
+        "reliability": 1.6325,
+        "epsilon": 0.03904294810756474,
+        "temperature": 0.22823046013534068
+      },
+      {
+        "iteration": 147,
+        "cost": 78.15265186539443,
+        "efficiency": 0.9998812642945281,
+        "reliability": 1.6325,
+        "epsilon": 0.03884773336702692,
+        "temperature": 0.22594815553398728
+      },
+      {
+        "iteration": 148,
+        "cost": 77.07144715149059,
+        "efficiency": 0.9998842392589605,
+        "reliability": 1.6325,
+        "epsilon": 0.03865349470019178,
+        "temperature": 0.22368867397864742
+      },
+      {
+        "iteration": 149,
+        "cost": 78.31451711881323,
+        "efficiency": 0.9998808189178426,
+        "reliability": 1.6325,
+        "epsilon": 0.038460227226690825,
+        "temperature": 0.22145178723886094
+      }
+    ],
+    "performance_evaluation": {
+      "cost_improvement": -59.02510187664032,
+      "efficiency_improvement": 0.06279266349683386,
+      "reliability_improvement": 13.961605584642248,
+      "convergence_speed": 0,
+      "final_cost": 78.31451711881323,
+      "final_efficiency": 0.9998808189178426,
+      "final_reliability": 1.6325
+    }
+  },
+  "pareto_front": [
+    {
+      "cost": 49.245116074711994,
+      "efficiency": 0.9994514489841502,
+      "reliability": 1.4658333333333333,
+      "params": {
+        "cable_radius": 0.017499999999999998,
+        "trench_cable_count": 1.0,
+        "lambda_weight": 0.4
+      }
+    },
+    {
+      "cost": 88.13594564850756,
+      "efficiency": 0.9998900039114937,
+      "reliability": 1.6362500000000002,
+      "params": {
+        "cable_radius": 0.0375,
+        "trench_cable_count": 1.0,
+        "lambda_weight": 0.35000000000000003
+      }
+    },
+    {
+      "cost": 88.33805480817634,
+      "efficiency": 0.9999027674008469,
+      "reliability": 1.6362500000000002,
+      "params": {
+        "cable_radius": 0.04,
+        "trench_cable_count": 1.0,
+        "lambda_weight": 0.35000000000000003
+      }
+    },
+    {
+      "cost": 70.33805480817634,
+      "efficiency": 0.9999027674008469,
+      "reliability": 1.6325,
+      "params": {
+        "cable_radius": 0.04,
+        "trench_cable_count": 1.0,
+        "lambda_weight": 0.35000000000000003
+      }
+    }
+  ],
+  "module_feedback": {
+    "module1": {
+      "suggested_zone_count": 1,
+      "recommended_panel_density": "high"
+    },
+    "module2": {
+      "optimal_cable_radius": 0.04,
+      "suggested_trench_count": 60,
+      "recommended_cable_count_per_trench": 1
+    }
+  },
+  "algorithm_info": {
+    "use_rl": true,
+    "use_multi_objective": true,
+    "iterations": 0,
+    "convergence": false
+  }
+}

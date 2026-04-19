@@ -1,0 +1,40 @@
+version: '3.8'
+
+services:
+  # 前端服务
+  frontend:
+    build:
+      context: .
+      dockerfile: deploy/frontend/Dockerfile
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+    restart: always
+    networks:
+      - pv-network
+
+  # 后端服务
+  backend:
+    build:
+      context: .
+      dockerfile: deploy/backend/Dockerfile
+    ports:
+      - "8003:8003"
+    volumes:
+      # 持久化数据目录
+      - ./data/results:/app/data/results
+      - ./outputs/visualizations:/app/outputs/visualizations
+      - ./data/processed:/app/data/processed
+      - ./data/instance_lib:/app/data/instance_lib
+    environment:
+      - PYTHONUNBUFFERED=1
+      - API_HOST=0.0.0.0
+      - API_PORT=8003
+    restart: always
+    networks:
+      - pv-network
+
+networks:
+  pv-network:
+    driver: bridge
